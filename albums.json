@@ -1,0 +1,587 @@
+[
+    {
+        "artists": ["Øxid", "Pröz"], 
+        "title": "Rich & Ruined",
+        "date": "01.09.2026",
+        "cover": "albums/Pröz/Rich_Ruined/Rich_Ruined.webp",
+        "allTracks": [
+        {"title": "Rich & Ruined", "artists": ["Øxid", "Pröz"], "audio": "albums/Pröz/Rich_Ruined/audio/oxid-proz--rich_ruined.mp3"},
+        {"title": "Every Night", "artists": ["Øxid", "Pröz"], "audio": "albums/Pröz/Rich_Ruined/audio/oxid-proz--every_night.mp3"},
+        {"title": "Fashion Hoe", "artists": ["Øxid", "Pröz"], "audio": "albums/Pröz/Rich_Ruined/audio/oxid-proz--fashion_hoe.mp3"}
+        ]
+    },
+    {
+        "artists": ["asteria"], 
+        "title": "7 DAYS TO DIE",
+        "date": "04.11.2026",
+        "cover": "albums/asteria/7_DAYS_TO_DIE/7_DAYS_TO_DIE.webp",
+        "allTracks": [
+        {"title": "WOAH", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - WOAH.mp3"},
+        {"title": "BOTTOMS UP", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - BOTTOMS UP.m4a"},
+        {"title": "SHUT THIS DOWN", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - SHUT THIS DOWN.m4a"},
+        {"title": "ALREADY DEAD", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - ALREADY DEAD.m4a"},
+        {"title": "FLAWLESS", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - FLAWLESS.m4a"},
+        {"title": "DEAL WITH THE DEVIL", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - DEAL WITH THE DEVIL.m4a"},
+        {"title": "YOU KNOW WHAT I MEAN?", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - YOU KNOW WHAT I MEAN.m4a"},
+        {"title": "1-800-FCK-W-ME", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - 1-800-FCK-W-ME.m4a"},
+        {"title": "LIKE IT LIKE THAT", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - LIKE IT LIKE THAN.m4a"},
+        {"title": "CAN’T TAKE MY SWAG", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - CANT TAKE MY SWAG.m4a"},
+        {"title": "ANTIDOTE", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - ANTIDOTE.m4a"},
+        {"title": "HIGH AS I WANNA", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - HIGH AS I WANNA.m4a"},
+        {"title": "NEVER GO TO SLEEP", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - NEVER GO TO SLEEP.m4a"},
+        {"title": "BLOOD ON MY JEANS", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - BLOOD ON MY JEANS.mp3"},
+        {"title": "SKIN TO SKIN", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - SKIN TO SKIN.m4a"},
+        {"title": "BOUND TO THE OXY", "artists": ["asteria", "kets4eki"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria, kets4eki - BOUND TO THE OXY.m4a"},
+        {"title": "I DON’T WANNA DIE BUT I DON’T WANNA LIVE", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - I DONT WANNA DIE BUT I DONT WANNA LIVE.m4a"},
+        {"title": "EVERYBODY MUST HATE ME", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - EVERYBODY MUST HATE ME.m4a"},
+        {"title": "GIVE MY EVERYTHING", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - GAVE MY EVERYTHING.m4a"},
+        {"title": "MAGICIAN", "artists": ["asteria"], "audio": "albums/asteria/7_DAYS_TO_DIE/audio/asteria - MAGICIAN.m4a"}
+        ]
+    },
+    {
+        "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], 
+        "title": "ASFRIDAYS",
+        "date": "",
+        "cover": "albums/asteria/ASFRIDAYS/ASFRIDAYS.webp",
+        "allTracks": [
+        {"title": "head to toe", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - head to toe.m4a"},
+        {"title": "i don’t care", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - i don’t care.m4a"},
+        {"title": "serotonin", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - serotonin.mp3"},
+        {"title": "no_more", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - no_more.mp3"},
+        {"title": "laughin to the bank", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - laughin to the bank.mp3"},
+        {"title": "different day, same drugs", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - different day, same drugs.mp3"},
+        {"title": "way it goes", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - way it goes.m4a"},
+        {"title": "sorry not sorry", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - sorry not sorry.m4a"},
+        {"title": "RIGHT NOW", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - RIGHT NOW.m4a"},
+        {"title": "WATCH ME BALL OUT", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - WATCH ME BALL OUT.m4a"},
+        {"title": "moving like a zombie", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - moving like a zombie.m4a"},
+        {"title": "moneyright", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - moneyright.m4a"},
+        {"title": "ON THE DAILY", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - ON THE DAILY.m4a"},
+        {"title": "TO THE FLOOR", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - TO THE FLOOR.m4a"},
+        {"title": "BLOODSTAIN BANDS", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - BLOODSTAIN BANDS.m4a"},
+        {"title": "quiet overdose", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - quiet overdose.mp3"},
+        {"title": "without me", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - without me.m4a"},
+        {"title": "drugs callin’", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - drugs callin.m4a"},
+        {"title": "cocaine bricks", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - cocaine bricks.m4a"},
+        {"title": "cuz i wanna", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - cuz i wanna.m4a"},
+        {"title": "if you bleed", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - if you bleed.m4a"},
+        {"title": "my friends r dead", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - my friends r dead.m4a"},
+        {"title": "iwokeuplike", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - iwokeuplike.m4a"},
+        {"title": "fresh asf", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - fresh asf.m4a"},
+        {"title": "all u can eat", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - all u can eat.m4a"},
+        {"title": "40 bands in this bitch", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - 40 bands in this bitch.m4a"},
+        {"title": "hell yeah!", "artists": ["Anarchist Sanctuary", "asteria", "kets4eki"], "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - hell yeah!.m4a"}
+        ]
+    },
+    {
+        "artists": ["asteria"], 
+        "title": "niche princess",
+        "date": "11.03.2026",
+        "cover": "albums/asteria/niche_princess/niche_princess.webp",
+        "allTracks": [
+        {"title": "dance for me", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--dance_for_me.mp3"},
+        {"title": "bad bad bad", "artists": ["asteria", "Lytra"], "audio": "albums/asteria/niche_princess/audio/asteria-lytra--bad_bad_bad.m4a"},
+        {"title": "make you sweet", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria-make_you_sweat.m4a"},
+        {"title": "keep a secret", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--keep_a_secret.mp3"},
+        {"title": "obsessed with you", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--obsessed_with_you.mp3"},
+        {"title": "whatever it takes", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--whatever_it_takes.mp3"},
+        {"title": "withdrawals remastered", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--withdrawals_remastered.mp3"},
+        {"title": "comfort zone", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--comfort_zone.mp3"},
+        {"title": "i’m back on the drugs", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--im_back_on_the_drugs.mp3"},
+        {"title": "one more line?", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--one_more_line.mp3"},
+        {"title": "make us one last line", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--make_us_one_last_line.mp3"},
+        {"title": "this is actually the last line because i ran out", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--this_is_actually_the_last_line_because_i_ran_out.mp3"},
+        {"title": "my broken record", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--my_broken_record.mp3"},
+        {"title": "i know ur getting sick of me", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--i_know_ur_getting_sick_of_me.mp3"},
+        {"title": "i just hope you tell me when you change your mind", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--i_just_hope_you_tell_me_when_you_change_your_mind.mp3"},
+        {"title": "running of time", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--running_of_time.mp3"},
+        {"title": "sippin soju", "artists": ["asteria", "Hoso"], "audio": "albums/asteria/niche_princess/audio/asteria-hoso--sippin_soju.mp3"},
+        {"title": "how could i be so stupid", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--how_could_i_be _so_stupid.mp3"},
+        {"title": "life update: she changed her mind", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--life_update_she_changed_her_mind.mp3"},
+        {"title": "guess i’m just invisible to you", "artists": ["asteria", "i wanna be a jack-o-lantern"], "audio": "albums/asteria/niche_princess/audio/asteria-i-wanna-be-a-jack-o-lantern--guess_im_just_invisible_to_you.m4a"},
+        {"title": "the only one you love", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--the_only_one_you_love.mp3"},
+        {"title": "everyday is the same in nz", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--everyday_is_the_same_in_nz.mp3"},
+        {"title": "sobbing at the strip club", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--sobbing_at_the_strip_club.mp3"},
+        {"title": "bleeding out", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--bleeding_out.mp3"},
+        {"title": "one way ticket", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--one_way_ticket.mp3"},
+        {"title": "look who’s back", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--look_whos_back.mp3"},
+        {"title": "possessed", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--possessed.mp3"},
+        {"title": "hahaha happy halloween bro", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--hahaha_happy_halloween_bro.mp3"},
+        {"title": "i’m not that stupid anymore", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--im_not_that_stupid_anymore.mp3"},
+        {"title": "i’ll stay sober (tfw ur a drug addict)", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--ill_stay_sober(tfw_ur_a_drug_addict).mp3"},
+        {"title": "all we need is us", "artists": ["asteria", "kets4eki"], "audio": "albums/asteria/niche_princess/audio/asteria-kets4eki--all_we_need_is_us.mp3"},
+        {"title": "hatefuck", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--hatefuck.mp3"},
+        {"title": "finale: guillotine", "artists": ["asteria"], "audio": "albums/asteria/niche_princess/audio/asteria--finale_guillotine.mp3"}     
+        ]
+    },
+    {
+        "artists": ["asteria"], 
+        "title": "SCARLET ASHES",
+        "date": "15.10.2025",
+        "cover": "albums/asteria/SCARLET_ASHES/SCARLET_ASHES.webp",
+        "allTracks": [
+        {"title": "that’s okay...", "artists": ["asteria"], "audio": "albums/asteria/SCARLET ASHES/audio/asteria - that`s okay....m4a"},
+        {"title": "i hate your friends", "artists": ["asteria"], "audio": "albums/asteria/SCARLET ASHES/audio/asteria - i hate your friends.m4a"},
+        {"title": "lie about this", "artists": ["asteria"], "audio": "albums/asteria/SCARLET ASHES/audio/asteria - lie about this.m4a"}
+        ]
+    },
+    {
+        "artists": ["asteria"], 
+        "title": "ASTERIA_VOL._1",
+        "date": "20.08.2025",
+        "cover": "albums/asteria/ASTERIA_VOL._1/ASTERIA_VOL._1.webp",
+        "allTracks": [
+        {"title": "MOVE YOUR BODY", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--move_your_body.mp3"},
+        {"title": "DIE FOR YOU", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--die_for_you.m4a"},
+        {"title": "WATCH THIS!", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--watch_this.mp3"},
+        {"title": "TELL ME LIES", "artists": ["asteria", "Odetari"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--tell_me_lies.mp3"},
+        {"title": "TOO MANY LINES!", "artists": ["asteria", "kets4eki"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria-kets4eki--too_many_lines.m4a"},
+        {"title": "DON’T UNDERSTAND IT", "artists": ["asteria", "kets4eki"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria-kets4eki--dont_understand_it.m4a"},
+        {"title": "ROCK THAT SHIT!", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--rock_that_shit.m4a"},
+        {"title": "WHAT YOU WANT!", "artists": ["asteria", "Hatsune Miku"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--what_you_want.m4a"},
+        {"title": "YOU CAN’T HIDE", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--you_cant_hide.m4a"},
+        {"title": "EXOTIC", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--exotic.m4a"},
+        {"title": "EYES ON ME", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--eyes_on_me.m4a"},
+        {"title": "DEAD AGAIN", "artists": ["asteria"], "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria--dead_again.mp3"}
+        ]
+    },
+    {
+        "artists": ["6arelyhuman", "asteria"], 
+        "title": "Cute Songs For Gangsters",
+        "date": "12.02.2025",
+        "cover": "albums/asteria/Cute_Songs_For_Gangsters/Cute_Songs_For_Gangsters.webp",
+        "allTracks": [
+        {"title": "BLOODBATH", "artists": ["6arelyhuman", "asteria"], "audio": "albums/asteria/Cute Songs For Gangsters/audio/6arelyhuman, asteria - BLOODBATH.m4a"},
+        {"title": "HYPNOTIZED", "artists": ["6arelyhuman", "asteria"], "audio": "albums/asteria/Cute Songs For Gangsters/audio/6arelyhuman, asteria - HYPNOTIZED.m4a"},
+        {"title": "RED MERCEDES", "artists": ["6arelyhuman", "asteria"], "audio": "albums/asteria/Cute Songs For Gangsters/audio/6arelyhuman, asteria - RED MERCEDES.m4a"},
+        {"title": "FADE AWAY", "artists": ["6arelyhuman", "asteria"], "audio": "albums/asteria/Cute Songs For Gangsters/audio/6arelyhuman, asteria - FADE AWAY.m4a"},
+        {"title": "Make Me Famous", "artists": ["6arelyhuman", "asteria"], "audio": "albums/asteria/Cute Songs For Gangsters/audio/6arelyhuman, asteria - Make Me Famous.m4a"}
+        ]
+    },
+    {
+        "artists": ["kets4eki","asteria"], 
+        "title": "RAVE2DEATH",
+        "date": "03.08.2023",
+        "cover": "albums/asteria/RAVE2DEATH/RAVE2DEATH.webp",
+        "allTracks": [
+        {"title": "#RAVELIFE", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - RAVELIFE.mp3"},
+        {"title": "FADED", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - FADED.mp3"},
+        {"title": "DOLLAR BILLS", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - DOLLAR BILLS.mp3"},
+        {"title": "TRYNA FUCK (SPARTA)", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - TRYNA FUCK (SPARTA).mp3"},
+        {"title": "COME ON", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - COME ON.mp3"},
+        {"title": "i fucked her friend", "artists": ["kets4eki","asteria"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria - i fucked her friend.mp3"},
+        {"title": "felling nothing", "artists": ["kets4eki", "asteria", "6arelyhuman"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria, 6arelyhuman - feeling nothing.mp3"},
+        {"title": "COUNT IT UP", "artists": ["kets4eki", "asteria", "hubithekid"], "audio": "albums/asteria/RAVE2DEATH/audio/kets4eki, asteria, hubithekid - COUNT IT UP.mp3"}
+        ]
+    },
+    {
+        "artists": ["d3r"], 
+        "title": "insanity",
+        "date": "30.10.2026",
+        "cover": "albums/d3r/insanity/insanity.webp",
+        "allTracks": [
+        {"title": "she", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--she.ogg"},
+        {"title": "butterflies", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--butterflies.ogg"},
+        {"title": "i chose you", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--i_chose_u.ogg"},
+        {"title": "sex", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--sex.ogg"},
+        {"title": "substances", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--substances.ogg"},
+        {"title": "morality", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--morality.ogg"},
+        {"title": "blueprint", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--blueprint.ogg"},
+        {"title": "monster", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--monster.ogg"},
+        {"title": "i cant feel my face", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--i_cant_fee_my_face.ogg"},
+        {"title": "im alone", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--im_alone.ogg"},
+        {"title": "burden (freestyle)", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--burden_(freestyle).ogg"},
+        {"title": "social suicide", "artists": ["d3r"], "audio": "albums/d3r/insanity/audio/d3r--social_suicide.ogg"}
+        ]
+    },
+    {
+        "artists": ["EPITXME"], 
+        "title": "SELFISH",
+        "date": "10.12.2025",
+        "cover": "albums/EPITXME/SELFISH/SELFISH.webp",
+        "allTracks": [
+        {"title": "SELFISH!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - SELFISH!.m4a"},
+        {"title": "WHERE WERE YOU?", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - WHERE WERE YOU.m4a"},
+        {"title": "CAN’T GET ENOUGH!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - CAN’T GET ENOUGH!.m4a"},
+        {"title": "CHANCE!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - CHANCE!.m4a"},
+        {"title": "ON MY OWN!", "artists": ["EPITXME", "4ortake"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME, 4ortake - ON MY OWN!.m4a"},
+        {"title": "TOLD HER NAH!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - TOLD HER NAH!.m4a"},
+        {"title": "I DON’T BELIEVE!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - I DON’T BELIEVE!.m4a"},
+        {"title": "NAH!", "artists": ["EPITXME"], "audio": "albums/EPITXME/SELFISH/audio/EPITXME - NAH!.m4a"}
+        ]
+    },
+    {
+        "artists": ["EPITXME"], 
+        "title": "UNAVOIDABLE",
+        "date": "02.05.2025",
+        "cover": "albums/EPITXME/UNAVOIDABLE/UNAVOIDABLE.webp",
+        "allTracks": [
+        {"title": "DISCUSSION (Skit)", "artists": ["EPITXME", "sxcredmane"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, sxcredmane - DISCUSSION (Skit).m4a"},
+        {"title": "#ELECTRONICSWAG!", "artists": ["EPITXME", "sxcredmane"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, sxcredmane - ELECTONICSWAG!.m4a"},
+        {"title": "ANYTHING YOU WANT!", "artists": ["EPITXME", "sxcredmane"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, sxcredmane - ANYTHING YOU WANT!.m4a"},
+        {"title": "LA LA LA", "artists": ["EPITXME", "xaduma"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, xaduma - LA LA LA.m4a"},
+        {"title": "TO THA BEAT!", "artists": ["EPITXME", "xaduma"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, xaduma - TO THA BEAT! (Remix).m4a"},
+        {"title": "WELCOME TO THE CLUB!", "artists": ["EPITXME"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME - WELCOME TO THE CLUB!.m4a"},
+        {"title": "EMO GIRL!", "artists": ["EPITXME"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME - EMO GIRL!.m4a"},
+        {"title": "SIPPIN ON WHITHEY!", "artists": ["EPITXME", "dollreal"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, dollreal - SIPPIN ON WHITNEY!.m4a"},
+        {"title": "TONIGHT I’M 21", "artists": ["EPITXME", "666tsukasa"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, 666tsukasa - TONIGHT I’M 21.mp3"},
+        {"title": "LEAVE ME ALONE!", "artists": ["EPITXME"], "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME - LEAVE ME ALONE!.mp3"}
+        ]
+    },
+    {
+        "artists": ["dmtboy"], 
+        "title": "DMTCORE",
+        "date": "17.07.2026",
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "allTracks": [
+        {"title": "GET KRANK", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - GET KRANK.m4a"},
+        {"title": "SUPA STA", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - SUPA STA.m4a"},
+        {"title": "ЭТУ И ТУ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ЭТУ И ТУ.m4a"},
+        {"title": "KONTAKT", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - KONTAKT.m4a"},
+        {"title": "ГИГАБАЙТЫ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ГИГАБАЙТЫ.m4a"},
+        {"title": "AMBASSADOR", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - AMBASSADOR.m4a"},
+        {"title": "SKINNY", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - SKINNY.m4a"},
+        {"title": "3GP", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - 3GP.m4a"},
+        {"title": "СЛОВИЛ ЗВЕЗДУ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - СЛОВИЛ ЗВЕЗДУ.m4a"},
+        {"title": "В СПАМ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - В СПАМ.m4a"},
+        {"title": "ИНЕТ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ИНЕТ.m4a"},
+        {"title": "ВЫХОД", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ВЫХОД.m4a"},
+        {"title": "SELEBA", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - SELEBA.m4a"},
+        {"title": "ANFISA", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ANFISA.mp3"},
+        {"title": "BIG FAIL", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - BIG FAIL.m4a"},
+        {"title": "MDK", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - MDK.m4a"},
+        {"title": "ПЕРЕЗАРЯДКА 3", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ПЕРЕЗАРЯДКА 3.m4a"},
+        {"title": "100500", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - 100500.m4a"},
+        {"title": "ГУДКИ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ГУДКИ.m4a"},
+        {"title": "ВСЁ КЛЁВА", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ВСЁ КЛЁВА.mp3"},
+        {"title": "КОММЕНТ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - КОММЕНТ.m4a"},
+        {"title": "НОВЫЕ", "artists": ["dmtboy", "diklor"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy, diklor - НОВЫЕ.m4a"},
+        {"title": "FAKWRK", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - FAKWRK.m4a"},
+        {"title": "ХЛОПАЙ", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ХЛОПАЙ.m4a"},
+        {"title": "RIGNTON", "artists": ["dmtboy"], "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - RINGTON.mp3"}
+        ]
+    },
+    {
+        "artists": ["dmtboy"], 
+        "title": "SUCK IT!",
+        "date": "14.03.2025",
+        "cover": "albums/dmtboy/SUCK-IT/SUCK-IT.webp",
+        "allTracks": [
+        {"title": "VIP", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--vip.m4a"},
+        {"title": "FUCK YEAH", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--fuck_yeah.m4a"},
+        {"title": "ЗАНЯЛ НИШУ", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--занял_нишу.m4a"},
+        {"title": "OMGDBL", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--omgdbl.m4a"},
+        {"title": "XXXXL", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--xxxxl.mp3"},
+        {"title": "TWERK", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--twerk.mp3"},
+        {"title": "SKIT IT", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--skit_it.mp3"},
+        {"title": "ONLINE", "artists": ["dmtboy", "diklor", "SHTRIHCOD", "dekma"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy-diklor-shtrihcod-dekma--online.mp3"},
+        {"title": "БОЛЬШЕ ГЛАМУРА", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--больше_гламура.m4a"},
+        {"title": "ACORN", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--acorn.m4a"},
+        {"title": "DG", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--dg.mp3"},
+        {"title": "MILF KLAB", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--milf_klab.m4a"},
+        {"title": "SUCK MY SWAG", "artists": ["dmtboy"], "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--suck_my_swag.mp3"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "ОКО",
+        "date": "14.08.2026",
+        "cover": "albums/clout/ОКО/ОКО.webp",
+        "allTracks": [
+        {"title": "Миром правит", "artists": ["clout"], "audio": "albums/clout/ОКО/audio/clout - Миром правит.m4a"},
+        {"title": "Ad4m", "artists": ["clout"], "audio": "albums/clout/ОКО/audio/clout - Ad4m.m4a"},
+        {"title": "BoneSSS", "artists": ["clout"], "audio": "albums/clout/ОКО/audio/clout - BoneSSS.m4a"},
+        {"title": "Чудо Света", "artists": ["clout"], "audio": "albums/clout/ОКО/audio/clout - Чудо Света.m4a"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "КИБЕРПСИХОЗ.ERROR",
+        "date": "27.02.2026",
+        "cover": "albums/clout/КИБЕРПСИХОЗ.ERROR/КИБЕРПСИХОЗ.ERROR.webp",
+        "allTracks": [
+        {"title": "МРТ", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - МРТ.m4a"},
+        {"title": "КоД ХаОса*404#", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - КоД ХаОса.m4a"},
+        {"title": "ХтП", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - ХтП.m4a"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "КАТАРСИС",
+        "date": "05.12.2025",
+        "cover": "albums/clout/КАТАРСИС/КАТАРСИС.webp",
+        "allTracks": [
+        {"title": "Клуб «КАТАРСИС»", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--клуб_катарсис.mp3"},
+        {"title": "ДеВо4Ка-Ту$оВка x_X", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--девочка_тусовка.mp3"},
+        {"title": "у тРуПа", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--у_трупа.mp3"},
+        {"title": "АнГел РейВ", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--ангел_рейв.mp3"},
+        {"title": "sEx dOLL%)", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--sex_doll.m4a"},
+        {"title": "ВиРуСы +_+", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--вирусы.mp3"},
+        {"title": "buRN In uR eyeS…", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--burn_in_ur_eyes.mp3"},
+        {"title": "My Bloody Heart", "artists": ["clout"], "audio": "albums/clout/КАТАРСИС/audio/clout--my_bloody_heart.mp3"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "КИБЕРПСИХОЗ.MP3",
+        "date": "18.04.2025",
+        "cover": "albums/clout/КИБЕРПСИХОЗ.MP3/КИБЕРПСИХОЗ.MP3.webp",
+        "allTracks": [
+        {"title": "ДИЛЕР", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.MP3/audio/clout--дилер.m4a"},
+        {"title": "ЭлЕктРоНный", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.MP3/audio/clout--электронный.m4a"},
+        {"title": "ДюРаСэлЛ%)9)", "artists": ["clout"], "audio": "albums/clout/КИБЕРПСИХОЗ.MP3/audio/clout--дюрасэлл.m4a"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "XD",
+        "date": "11.10.2024",
+        "cover": "albums/clout/XD/XD.webp",
+        "allTracks": [
+        {"title": "бЕзЗзУмИе xDDD", "artists": ["clout"], "audio": "albums/clout/XD/audio/clout--безззумие_xddd.m4a"},
+        {"title": "КИСЛОТА X_X", "artists": ["clout"], "audio": "albums/clout/XD/audio/clout--кислота_x_x.mp3"},
+        {"title": "пОлЕтАеМ? (n30N k1nG)", "artists": ["clout"], "audio": "albums/clout/XD/audio/clout--полетаем_(n30n_k1ng).m4a"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "HEADLINER",
+        "date": "26.07.2024",
+        "cover": "albums/clout/HEADLINER/HEADLINER.webp",
+        "allTracks": [
+        {"title": "UR0D", "artists": ["clout"], "audio": "albums/clout/HEADLINER/audio/clout--ur0d.m4a"},
+        {"title": "HBA", "artists": ["clout"], "audio": "albums/clout/HEADLINER/audio/clout--hba.m4a"},
+        {"title": "WTF?!", "artists": ["clout"], "audio": "albums/clout/HEADLINER/audio/clout--wtf.m4a"}
+        ]
+    },
+    {
+        "artists": ["clout"], 
+        "title": "ERA OF DARKNESS",
+        "date": "06.03.2024",
+        "cover": "albums/clout/ERA_OF_DARKNESS/ERA_OF_DARKNESS.webp",
+        "allTracks": [
+        {"title": "TIME", "artists": ["clout"], "audio": "albums/clout/ERA_OF_DARKNESS/audio/clout--time.m4a"},
+        {"title": "RED", "artists": ["clout"], "audio": "albums/clout/ERA_OF_DARKNESS/audio/clout--red.m4a"},
+        {"title": "MONEY ADDICT", "artists": ["clout"], "audio": "albums/clout/ERA_OF_DARKNESS/audio/clout--money_addict.m4a"},
+        {"title": "FUK YOUR EXES", "artists": ["clout"], "audio": "albums/clout/ERA_OF_DARKNESS/audio/clout--fuk_your_exes.m4a"},
+        {"title": "MISSION", "artists": ["clout"], "audio": "albums/clout/ERA_OF_DARKNESS/audio/clout--mission.m4a"}
+        ]
+    },
+    {
+        "artists": ["wikuro","Vee4r"], 
+        "title": "KNIVES EP",
+        "date": "04.05.2026",
+        "cover": "albums/wikuro/KNIVES_EP/KNIVES_EP.webp",
+        "allTracks": [
+        {"title": "WELCOME TO THE STABBING", "artists": ["wikuro", "Vee4r"], "audio": ""},
+        {"title": "KNIVES", "artists": ["wikuro", "Vee4r"], "audio": "albums/wikuro/KNIVES EP/audio/wikuro, Vee4r - KNIVES.mp3"},
+        {"title": "I WANT IT", "artists": ["wikuro", "Vee4r"], "audio": "albums/wikuro/KNIVES EP/audio/wikuro, Vee4r - I WANT IT!.mp3"},
+        {"title": "BETTER!", "artists": ["wikuro", "Vee4r"], "audio": "albums/wikuro/KNIVES EP/audio/wikuro, Vee4r - BETTER!.mp3"}
+        ]
+    },
+    {
+        "artists": ["rompy"], 
+        "title": "mvp",
+        "date": "30.10.2026",
+        "cover": "albums/rompy/mvp/mvp.webp",
+        "allTracks": [
+        {"title": "//ferragaмо", "artists": ["rompy"], "audio": "albums/rompy/mvp/audio/rompy--ferragaмо.mp3"},
+        {"title": "//иkоnы", "artists": ["rompy"], "audio": "albums/rompy/mvp/audio/rompy--иkоnы.mp3"}
+        ]
+    },
+    {
+        "artists": ["rompy"], 
+        "title": "//mixgore 2",
+        "date": "28.08.2026",
+        "cover": "albums/rompy/mixgore_2/mixgore_2.webp",
+        "allTracks": [
+        {"title": "//", "artists": ["rompy"], "audio": ""},
+        {"title": "//adиdas", "artists": ["rompy"], "audio": "albums/rompy/mixgore_2/audio/rompy--adиdas.mp3"},
+        {"title": "//dovolensoboi", "artists": ["rompy", "keijo!"], "audio": "albums/rompy/mixgore_2/audio/rompy-keijo--dovolensoboi.mp3"},
+        {"title": "//x_x", "artists": ["rompy", "eikko"], "audio": "albums/rompy/mixgore_2/audio/rompy--x_x.mp3"},
+        {"title": "//moggaet", "artists": ["rompy"], "audio": "albums/rompy/mixgore_2/audio/rompy-eikko--x_x.mp3"},
+        {"title": "//serdцe", "artists": ["rompy"], "audio": "albums/rompy/mixgore_2/audio/rompy--serdцe.mp3"},
+        {"title": "//devil", "artists": ["rompy", "Юпи"], "audio": "albums/rompy/mixgore_2/audio/rompy-Юпи--devil.mp3"},
+        {"title": "//devil (alternative version)", "artists": ["rompy", "Юпи"], "audio": "albums/rompy/mixgore_2/audio/rompy-Юпи--devil_(alternative_version).mp3"},
+        {"title": "//kiss", "artists": ["rompy", "keijo!"], "audio": "albums/rompy/mixgore_2/audio/rompy-keijo--kiss.mp3"},
+        {"title": "//biohazard", "artists": ["rompy"], "audio": "albums/rompy/mixgore_2/audio/rompy--biohazard.mp3"},
+        {"title": "//taneц", "artists": ["rompy"], "audio": "albums/rompy/mixgore_2/audio/rompy-taneц.mp3"}
+        ]
+    },
+    {
+        "artists": ["rompy"], 
+        "title": "//outlaw",
+        "date": "05.12.2025",
+        "cover": "albums/rompy/outlaw/outlaw.webp",
+        "allTracks": [
+        {"title": "//masка", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--masка.m4a"},
+        {"title": "//cry_0n_me", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--cry_0n_me.m4a"},
+        {"title": "//оjоги", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--оjоги.m4a"},
+        {"title": "//лast_пartи", "artists": ["rompy", "keijo!"], "audio": "albums/rompy/outlaw/audio/rompy-keijo--лast_пartи.m4a"},
+        {"title": "//пнеvмония", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--пнеvмония.m4a"},
+        {"title": "//bэд_коmпanи", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--bэд_коmпanи.mp3"},
+        {"title": "//деmония", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--деmония.m4a"},
+        {"title": "//лонdон", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--лонdон.mp3"},
+        {"title": "//turnitup", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--turnitup.m4a"},
+        {"title": "//g0rekи", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--g0rekи.m4a"},
+        {"title": "//bоль", "artists": ["rompy"], "audio": "albums/rompy/outlaw/audio/rompy--bоль.m4a"}
+        ]
+    },
+    {
+        "artists": ["rompy"], 
+        "title": "//mixgore",
+        "date": "11.04.2025",
+        "cover": "albums/rompy/mixgore/mixgore.webp",
+        "allTracks": [
+        {"title": "//dangerous", "artists": ["rompy"], "audio": "albums/rompy/mixgore/audio/rompy--dangerous.m4a"},
+        {"title": "//nedomoгание", "artists": ["rompy"], "audio": "albums/rompy/mixgore/audio/rompy--nedomoгание.m4a"},
+        {"title": "//bestgore", "artists": ["rompy", "Drugpy"], "audio": "albums/rompy/mixgore/audio/rompy-drugpy--bestgore.mp3"},
+        {"title": "//staлкер", "artists": ["rompy", "keijo!"], "audio": "albums/rompy/mixgore/audio/rompy-keijo--staлкер.m4a"},
+        {"title": "//bolen", "artists": ["rompy"], "audio": "albums/rompy/mixgore/audio/rompy--bolen.mp3"},
+        {"title": "/tы_поkойниk", "artists": ["rompy"], "audio": "albums/rompy/mixgore/audio/rompy--tы_поkойниk.m4a"}
+        ]
+    },
+    {
+        "artists": ["fever lie"], 
+        "title": "К0ШМ4Р",
+        "date": "20.11.2026",
+        "cover": "albums/fever_lie/К0ШМ4Р/К0ШМ4Р.webp",
+        "allTracks": [
+        {"title": "DLC", "artists": ["fever lie"], "audio": "albums/fever_lie/К0ШМ4Р/audio/fever-lie--dlc.mp3"},
+        {"title": "СКР1М3Р", "artists": ["fever lie", "alreadytrash"], "audio": "albums/fever_lie/К0ШМ4Р/audio/fever-lie-alreadytrash--скр1м3р.mp3"},
+        {"title": "М4НЬ9К", "artists": ["fever lie"], "audio": "albums/fever_lie/К0ШМ4Р/audio/fever-lie--м4нь9к.mp3"},
+        {"title": "Н0Н СТ0П", "artists": ["fever lie"], "audio": "albums/fever_lie/К0ШМ4Р/audio/fever-lie--н0н_ст0п.mp3"}
+        ]
+    },
+    {
+        "artists": ["fever lie"], 
+        "title": "М3Т4М0РФ0З",
+        "date": "18.09.2026",
+        "cover": "albums/fever_lie/М3Т4М0РФ0З/М3Т4М0РФ0З.webp",
+        "allTracks": [
+        {"title": "Т3МНЫ3 МЫСЛ1", "artists": ["fever lie"], "audio": "albums/fever_lie/М3Т4М0РФ0З/audio/fever-lie--т3мны3_мысл1.mp3"},
+        {"title": "М0Н4СТЫРЬ", "artists": ["fever lie"], "audio": "albums/fever_lie/М3Т4М0РФ0З/audio/fever-lie--мон4стырь.mp3"}
+        ]
+    },
+    {
+        "artists": ["fever lie"], 
+        "title": "П4Р4Н0РМ4ЛЬН03",
+        "date": "01.05.2026",
+        "cover": "albums/fever_lie/П4Р4Н0РМ4ЛЬН03/П4Р4Н0РМ4ЛЬН03.webp",
+        "allTracks": [
+        {"title": "т3хн0/p4r4n0rm4l", "artists": ["fever lie"], "audio": "albums/fever_lie/П4Р4Н0РМ4ЛЬН03/audio/fever-lie--т3хн0_p4r4n0rm4l.mp3"},
+        {"title": "4СФ1КС19", "artists": ["fever lie"], "audio": "albums/fever_lie/П4Р4Н0РМ4ЛЬН03/audio/fever-lie--4сф1кс19.m4a"},
+        {"title": "ЗЛ0", "artists": ["fever lie"], "audio": "albums/fever_lie/П4Р4Н0РМ4ЛЬН03/audio/fever-lie--зл0.m4a"},
+        {"title": "МЫ 1Z 4Д4", "artists": ["fever lie", "akiko!"], "audio": "albums/fever_lie/П4Р4Н0РМ4ЛЬН03/audio/fever-lie-akiko--мы_1z_4д4.mp3"}
+        ]
+    },
+    {
+        "artists": ["fever lie"], 
+        "title": "К0ЛЛ4ПС",
+        "date": "06.02.2026",
+        "cover": "albums/fever_lie/К0ЛЛ4ПС/К0ЛЛ4ПС.webp",
+        "allTracks": [
+        {"title": "1НГ1Б1Т0Р", "artists": ["fever lie"], "audio": "albums/fever_lie/К0ЛЛ4ПС/audio/fever-lie--1нг1б1т0р.m4a"},
+        {"title": "П4Д0Н0К", "artists": ["fever lie"], "audio": "albums/fever_lie/К0ЛЛ4ПС/audio/fever-lie--п4д0н0к.m4a"}
+        ]
+    },
+    {
+        "artists": ["fever lie"], 
+        "title": "Д3П3РС0Н4Л1З4Ц19",
+        "date": "05.12.2025",
+        "cover": "albums/fever_lie/Д3П3РС0Н4Л1З4Ц19/Д3П3РС0Н4Л1З4Ц19.webp",
+        "allTracks": [
+        {"title": "L3ZV13", "artists": ["fever lie"], "audio": "albums/fever_lie/Д3П3РС0Н4Л1З4Ц19/audio/fever-lie--l3zv13.m4a"},
+        {"title": "С4МЫЙ ЗЛ0Й", "artists": ["fever lie"], "audio": "albums/fever_lie/Д3П3РС0Н4Л1З4Ц19/audio/fever-lie--с4мый_зл0й.m4a"}
+        ]
+    },
+    {
+        "artists": ["vinetta"], 
+        "title": "CULT",
+        "date": "10.04.2026",
+        "cover": "albums/vinetta/CULT/CULT.webp",
+        "allTracks": [
+        {"title": "ПУЛЬС", "artists": ["vinetta"], "audio": "albums/vinetta/CULT/audio/vinetta - ПУЛЬС.m4a"},
+        {"title": "СЕТИ", "artists": ["vinetta"], "audio": "albums/vinetta/CULT/audio/vinetta - СЕТИ.m4a"},
+        {"title": "D4BST3P", "artists": ["vinetta"], "audio": "albums/vinetta/CULT/audio/vinetta - D4BST3P.m4a"}
+        ]
+    },
+    {
+        "artists": ["vinetta"], 
+        "title": "ПЛ0ТЬ",
+        "date": "28.07.2025",
+        "cover": "albums/vinetta/ПЛ0ТЬ/ПЛ0ТЬ.webp",
+        "allTracks": [
+        {"title": "0TPUST1", "artists": ["vinetta"], "audio": "albums/vinetta/ПЛ0ТЬ/audio/vinetta - 0TPUST1.m4a"},
+        {"title": "RAZ0RV1", "artists": ["vinetta"], "audio": "albums/vinetta/ПЛ0ТЬ/audio/vinetta - RAZ0RV1.mp3"},
+        {"title": "K0ST1", "artists": ["vinetta"], "audio": "albums/vinetta/ПЛ0ТЬ/audio/vinetta - K0ST1.m4a"},
+        {"title": "ZARAZ4", "artists": ["vinetta"], "audio": "albums/vinetta/ПЛ0ТЬ/audio/vinetta - ZARAZ4.m4a"}
+        ]
+    },
+    {
+        "artists": ["блэйзи?"], 
+        "title": "h0rny_p4wz.blz",
+        "date": "26.12.2025",
+        "cover": "albums/блэйзи/h0rny_p4wz.blz/h0rny_p4wz.blz.webp",
+        "allTracks": [
+        {"title": "Vtel3gr4m ))", "artists": ["блэйзи?"], "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи--vtel3gr4m.m4a"},
+        {"title": "z4#balo ///", "artists": ["блэйзи?", "fluksa"], "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи--z43balo.mp3"},
+        {"title": "-хф..~", "artists": ["блэйзи?", "лиля водкина"], "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи---хф.m4a"},
+        {"title": "лень :/", "artists": ["блэйзи?"], "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи--лень.mp3"},
+        {"title": "d0g.core :3", "artists": ["блэйзи?"], "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи---d0gcore.m4a"}
+        ]
+    },
+    {
+        "artists": ["xxxmanera"], 
+        "title": "Man of Era 3",
+        "date": "26.12.2025",
+        "cover": "albums/xxxmanera/Man_of_Era_3/Man_of_Era_3.webp",
+        "allTracks": [
+        {"title": "Mood Down Paper Up", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--mood_down_paper_up.m4a"},
+        {"title": "Тает лед", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--тает_лед.m4a"},
+        {"title": "T-Pain", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--t-pain.m4a"},
+        {"title": "Я хочу", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--я_хочу.m4a"},
+        {"title": "Stranger Things", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--stranger_things.m4a"},
+        {"title": "Emo Emo", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/Man_of_Era_3/audio/xxxmanera--emo_emo.m4a"}
+        ]
+    },
+    {
+        "artists": ["xxxmanera"], 
+        "title": "HUNNID: GATEKEEPING",
+        "date": "31.01.2025",
+        "cover": "albums/xxxmanera/HUNNID_GATEKEEPING/HUNNID_GATEKEEPING.webp",
+        "allTracks": [
+        {"title": "neсtar", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--neсtar.mp3"},
+        {"title": "presidential", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--presidential.mp3"},
+        {"title": "usb", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--usb.mp3"},
+        {"title": "reflex80", "artists": ["xxxmanera", "CODE80"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera-code80--reflex80.mp3"},
+        {"title": "osamaslon", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--osamaslon.mp3"},
+        {"title": "for sure", "artists": ["xxxmanera", "Josodo"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera-josodo--for_sure.mp3"},
+        {"title": "nevada", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--nevada.mp3"},
+        {"title": "double it", "artists": ["xxxmanera", "Джон Гарик"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera-джон-гарик--double_it.m4a"},
+        {"title": "sniper", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--sniper.mp3"},
+        {"title": "tourist", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--tourist.mp3"},
+        {"title": "yaga", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--yaga.mp3"},
+        {"title": "passout", "artists": ["xxxmanera", "Nikitsunami"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera-nikitsunami--passout.m4a"},
+        {"title": "lovin", "artists": ["xxxmanera"], "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--lovin.m4a"}
+        ]
+    },
+    {
+        "artists": ["CR0T0N"], 
+        "title": "The Red Carpet",
+        "date": "22.02.2026",
+        "cover": "albums/CR0T0N/The_Red_Carpet/The_Red_Carpet.webp",
+        "allTracks": [
+        {"title": "Red Carpet Walk!", "artists": ["CR0T0N", "Kana Paint"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-kana-paint--red_carpet_walk.m4a"},
+        {"title": "Blah Blah Blah", "artists": ["CR0T0N", "Mika Montag"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-mika-montag--blah_blah_blah.m4a"},
+        {"title": "BE LIKE US", "artists": ["CR0T0N", "prvttyscrzz", "Brennn"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-prvttyscrzz-brennn--be_like_us.m4a"},
+        {"title": "Spontaneous", "artists": ["CR0T0N", "Anti-Light"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-anti-light--spontaneous.m4a"},
+        {"title": "NO YOU DONT!", "artists": ["CR0T0N", "euphoria"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-euphoria--no_you_dont.m4a"},
+        {"title": "Do My Way!", "artists": ["CR0T0N", "GASPXR", "HAR$h"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-gaspxr-harsh--do_my_way.m4a"},
+        {"title": "Change The Subject", "artists": ["CR0T0N", "prvttyscrzz"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-prvttyscrzz--change_the_subject.m4a"},
+        {"title": "Ignorance is Bliss", "artists": ["CR0T0N", "AfterDRK", "HAR$h"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-afterdrk-harsh--ignorance_is_bliss.m4a"},
+        {"title": "LIKE DAMN", "artists": ["CR0T0N", "hydrakuma13", "$kirmish"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-hydrakuma13-skirmish--like_damn.m4a"},
+        {"title": "Always On My Mind", "artists": ["CR0T0N", "444pluto"], "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-444pluto--always_on_my_mind.m4a"}
+        ]
+    }
+]

@@ -3,7 +3,7 @@ const mixSong_button = document.querySelector('.mix_songs_button')
 const prevSong_button = document.querySelector('.prev_song_button')
 const playSong_button = document.querySelector('.play_song_button')
 const nextSong_button = document.querySelector('.next_song_button')
-const repeatSong_button = document.querySelector('.repeat_song_button')
+const repeatSong_button = document.querySelector('.loop_song_button')
 const volume_play_button = document.querySelector('.volume_play_button')
 
 
@@ -159,7 +159,7 @@ const photos_artists = [
     },
     {
         text: 'Kai Angel',
-        photo: 'artists/Kai Angel.jpg',
+        photo: 'artists/Kai Angel.png',
     },
     {
         text: 'dollreal',
@@ -284,6 +284,12 @@ const songs = [
         artist_2: 'kets4eki',
         artist_3: 'HAR$h',
         audio: 'audio/444pluto, kets4eki, HAR$h - SIP THAT!.mp3',
+    },
+    {
+        cover: 'images/d3r - red flag.jpg',
+        title: 'red flag',
+        artist_1: 'd3r',
+        audio: 'audio/d3r - red flag.m4a',
     },
     {
         cover: 'images/Anarchist Sanctuary, asteria, kets4eki  - i don’t care.png',
@@ -1853,6 +1859,27 @@ const albums = [
     {
         // Kai Angel
         artists: ['Kai Angel'], 
+        title: 'Shh...',
+        cover: 'albums/Kai Angel/Shh/Kai Angel - Sh....webp',
+        songs: [
+        {title: 'TV', artists: ['Kai Angel'], audio: ''},
+        {title: 'Mulholland', artists: ['Kai Angel'], audio: ''},
+        {title: 'evil icon baby', artists: ['Kai Angel'], audio: ''},
+        {title: 'pleasure', artists: ['Kai Angel'], audio: ''},
+        {title: 'NAKED', artists: ['Kai Angel'], audio: ''},
+        {title: 'Razorblade kiss', artists: ['Kai Angel'], audio: ''},
+        {title: 'Pretty Girls', artists: ['Kai Angel'], audio: ''},
+        {title: 'andy warho!', artists: ['Kai Angel'], audio: ''},
+        {title: '1 more', artists: ['Kai Angel'], audio: ''},
+        {title: 'BABYLON', artists: ['Kai Angel'], audio: ''},
+        {title: 'le royal monceau gatsby séance', artists: ['Kai Angel'], audio: ''},
+        {title: 'Limousine Music', artists: ['Kai Angel'], audio: ''},
+        {title: 'yes i glow in the dark but also i am the dark', artists: ['Kai Angel'], audio: ''},
+        {title: 'Flowers', artists: ['Kai Angel'], audio: ''},
+        ]
+    },
+    {
+        artists: ['Kai Angel'], 
         title: 'damage',
         cover: 'albums/Kai Angel/damage/Kai Angel - damage.jpeg',
         songs: [
@@ -2043,25 +2070,6 @@ let isShuffled = false; // Состояние кнопки перемешива�
 let isRepeated = false; // Состояние кнопки повтора (вкл/выкл)
 
 
-// МИНИ-ПЛЕЕР
-const miniPlayer = document.querySelector('.mini-player');
-const miniCover = document.querySelector('.mini-player-track_cover');
-const miniTitle = document.querySelector('.mini-player-track-title');
-const miniArtist = document.querySelector('.mini-player-track-artist');
-const miniProgress = document.querySelector('.mini-player-progress-bar');
-const miniCurrentTime = document.querySelector('.mini-player-track-current-time');
-const miniDuration = document.querySelector('.mini-player-track-duration');
-
-
-// КНОПКИ МИНИ-ПЛЕЕРА
-const miniPlayBtn = miniPlayer.querySelector('.play_song_button');
-const miniPrevBtn = miniPlayer.querySelector('.prev_song_button');
-const miniNextBtn = miniPlayer.querySelector('.next_song_button');
-const miniMixBtn = miniPlayer.querySelector('.mix_songs_button');
-const miniRepeatBtn = miniPlayer.querySelector('.repeat_song_button');
-const miniVolumeBtn = miniPlayer.querySelector('.volume_play_button');
-
-
 // ОБНОВИТЬ ЧТО-ТО
 const fragment_songs = document.createDocumentFragment();
 
@@ -2075,11 +2083,9 @@ function updateSong(track, customCover = null) {
     songCover.src = customCover || track.cover;
     openCoverImg.src = songCover.src
     songTitle.textContent = track.title;
-    if (miniCover) miniCover.src = customCover || track.cover;
-    if (miniTitle) miniTitle.textContent = track.title;
     
     let artistsArray = [];
-    if (Array.isArray(track.artists)) { // Что это?
+    if (Array.isArray(track.artists)) {
         artistsArray = track.artists;
     } else {
         for (const key in track) {
@@ -2090,7 +2096,6 @@ function updateSong(track, customCover = null) {
     }
  
     songArtists.textContent = artistsArray.join(', ');
-    if (miniArtist) miniArtist.textContent = artistsArray.join(', ');
     
     test_grid.innerHTML = '';
     const localFragment = document.createDocumentFragment();
@@ -2138,10 +2143,6 @@ function updateSong(track, customCover = null) {
     audio.onloadedmetadata = function() {
         progress.value = 0;
         progress.max = audio.duration;
-        if (miniProgress) {
-            miniProgress.value = 0;
-            miniProgress.max = audio.duration;
-        }
     };
 
     // ===========================================================================
@@ -2196,11 +2197,11 @@ function updateSong(track, customCover = null) {
             if (titleEl) elementTitle = titleEl.textContent.trim();
         } 
         else if (t.classList.contains('single-grid')) {
-            const titleEl = t.querySelector('.single-title');
+            const titleEl = t.querySelector('.track-title');
             if (titleEl) elementTitle = titleEl.textContent.trim();
         }
         else if (t.classList.contains('all-single-grid')) {
-            const titleEl = t.querySelector('.all-single-grid-title');
+            const titleEl = t.querySelector('.track-title');
             if (titleEl) elementTitle = titleEl.textContent.trim();
         }
         else if (t.classList.contains('album-grid')) {
@@ -2280,36 +2281,26 @@ function sToStr(s) {
 // ВОСПРОИЗВЕДЕНИЕ АУДИО
 playSong_button.addEventListener("click", function() {
     if (!audio.paused) {
-        playSong_button.src = 'icons/play-button.svg'
+        playSong_button.src = 'icons/main-play-icon.svg'
         audio.pause()
     }
     else {
-        playSong_button.src = 'icons/pause-button.svg'
+        playSong_button.src = 'icons/main-pause-icon.svg'
         audio.play()
     }
 })
 
 
 // ЗВУК ПЕСНИ (ОСНОВНОЙ ПЛЕЕР)
-const audioplayerPlayer = document.querySelector('.audioplayer__player')
+const audioplayerPlayer = document.querySelector('.player')
 const changeVolumeBox = audioplayerPlayer.querySelector('.change-volume-box')
 const volumeControl = audioplayerPlayer.querySelector('.volume-control')
 const changeVolume = audioplayerPlayer.querySelector('.change-volume')
-
-// ЗВУК ПЕСНИ (МИНИ-ПЛЕЕР)
-const changeVolumeBoxMini = miniPlayer.querySelector('.change-volume-box')
-const volumeControlMini = miniPlayer.querySelector('.volume-control')
-const changeVolumeMini = miniPlayer.querySelector('.change-volume') 
 
 // Показываем/скрываем при наведении в основном плеере
 volume_play_button.addEventListener('mouseenter', () => changeVolumeBox.classList.add('is-active'))
 volumeControl.addEventListener('mouseleave', () => changeVolumeBox.classList.remove('is-active'))
 
-// Показываем/скрываем при наведении в мини-плеере
-if (miniVolumeBtn && changeVolumeBoxMini && volumeControlMini) {
-  miniVolumeBtn.addEventListener('mouseenter', () =>  changeVolumeBoxMini.classList.add('is-active'))
-  volumeControlMini.addEventListener('mouseleave', () => changeVolumeBoxMini.classList.remove('is-active'))
-}
 
 // Переменная для хранения громкости
 let currentVolume = changeVolume.value
@@ -2320,14 +2311,12 @@ function updateVolumeInterface(volumeValue) {
   
   // Синхронизируем положение обоих ползунков
   changeVolume.value = volumeValue;
-  if (changeVolumeMini) changeVolumeMini.value = volumeValue;
 
   // Находим иконку в зависимости от уровня звука
-  const iconSrc = volumeValue == 0 ? 'icons/mute-button.svg' : 'icons/unmute-button.svg';
+  const iconSrc = volumeValue == 0 ? 'icons/mute-icon.svg' : 'icons/unmute-icon.svg';
 
   // Меняем иконки на кнопках напрямую
   if (volume_play_button) volume_play_button.src = iconSrc;
-  if (miniVolumeBtn) miniVolumeBtn.src = iconSrc;
 }
 
 // Слушатель для основного ползунка
@@ -2337,16 +2326,8 @@ changeVolume.addEventListener('input', (event) => {
   if (value > 0) currentVolume = value; 
 })
 
-// Слушатель для ползунка в мини-плеере
-if (changeVolumeMini) {
-  changeVolumeMini.addEventListener('input', (event) => {
-    const value = event.target.value;
-    updateVolumeInterface(value);
-    if (value > 0) currentVolume = value;
-  })
-}
 
-// КЛИК ПО КНОПКЕ MUTE (ГЛАВНАЯ И В МИНИ-ПЛЕЕРЕ)
+// КЛИК ПО КНОПКЕ MUTE
 function toggleMute(event) {
   // Останавливаем всплытие события, чтобы mouseleave/click других элементов не мешали
   event.stopPropagation(); 
@@ -2362,7 +2343,7 @@ function toggleMute(event) {
 
 // Универсальный обработчик клика для всего документа
 document.addEventListener('click', (event) => {
-  // Проверяем, нажали ли мы на кнопку громкости (в основном или мини-плеере)
+  // Проверяем, нажали ли мы на кнопку громкости 
   const clickedButton = event.target.closest('.volume_play_button');
   
   if (clickedButton) {
@@ -2377,21 +2358,6 @@ document.addEventListener('click', (event) => {
     }
   }
 });
-
-
-// КНОПКИ ПАНЕЛИ
-const panel_buttons = document.querySelectorAll('.panel_btn') 
-
-panel_buttons[0].classList.add('clicked')
-
-for (let i = 0; i < panel_buttons.length; i++) {
-    panel_buttons[i].addEventListener('click', ()=> {
-        panel_buttons.forEach(item => {
-            item.classList.remove('clicked')
-            panel_buttons[i].classList.add('clicked')
-        })
-    })
-}
 
 
 // ТРЕКЛИСТ
@@ -2457,7 +2423,6 @@ track.forEach((item, index) => {
     item.addEventListener('mouseenter', ()=> { onItemHover.style.display = 'block' })
     item.addEventListener('mouseleave', ()=> { onItemHover.style.display = 'none' })
 
-    const song = songs[index]
     item.addEventListener('click', () => {
         if (item.classList.contains('track-active')) {
             togglePlay();
@@ -2484,7 +2449,7 @@ track.forEach((item, index) => {
         }
         
         updateSong(songs[index]);
-        playSong_button.src = 'icons/pause-button.svg';
+        playSong_button.src = 'icons/main-pause-icon.svg';
         audio.play();
     });
 })
@@ -2532,10 +2497,12 @@ const artistProfile = document.querySelector('.artist-profile')
 const artistProfileImg = document.querySelector('.artist-profile-img')
 const artistProfileName = document.querySelector('.artist-profile-name')
 const singleImg = document.querySelectorAll('.single-img')
-const singleTitle = document.querySelectorAll('.single-title')
+const singleTitle = document.querySelectorAll('.track-title')
 const closeArtistProfile = document.querySelector('.close-artist-profile')
 
 card.forEach(item => {
+    item.classList.add('pane_btn')
+    item.dataset.tab = ('artist-profile')
     item.addEventListener('click', ()=> {
         const proverka = item.textContent
         const checkList = photos_artists.find(artist => artist.text === proverka)
@@ -2543,7 +2510,6 @@ card.forEach(item => {
         if (checkList) {
             artistProfileImg.src = checkList.photo
             artistProfileName.textContent = checkList.text
-            artistProfile.classList.add('active')
         }
 
         appendSingle();
@@ -2561,17 +2527,29 @@ const closeOpenCover = document.querySelector('.close-open-cover')
 const openCoverBack = document.querySelector('.open-cover-back')
 
 function openSongCover() {
-    openCover.style.display = 'block'
-    openCoverBack.style.display = 'block'
+    openCover.classList.add('active');
+    openCoverBack.classList.add('active');
 }
 
 function closeSongCover() {
-    openCover.style.display = 'none'
-    openCoverBack.style.display = 'none'
+    openCover.classList.remove('active');
+    openCoverBack.classList.remove('active');
 }
 
-songCover.addEventListener('click', () => {openSongCover()})
-closeOpenCover.addEventListener('click', () => {closeSongCover()})
+songCover.addEventListener('click', (event) => {
+    event.stopPropagation(); 
+    openSongCover();
+});
+
+closeOpenCover.addEventListener('click', () => {closeSongCover()});
+
+document.addEventListener('click', (event) => {
+    if (openCover.classList.contains('active')) {
+        if (event.target === openCoverBack || !openCover.contains(event.target)) {
+            closeSongCover();
+        }
+    }
+});
 
 
 // СИНГЛЫ В ПРОФИЛЕ ИСПОЛНИТЕЛЯ
@@ -2584,7 +2562,7 @@ function appendSingle() {
     let addedCount = 0; 
     const currentArtist = artistProfileName.textContent;
     for (const song of songs) {
-        if (addedCount == 4) break; 
+        if (addedCount == 5) break; 
 
         let isTargetArtist = false;
         const artists = [];
@@ -2606,10 +2584,10 @@ function appendSingle() {
             const newSingleArtist = document.createElement('div');
             
             newSingle.classList.add('single-grid');
-            newSingleImg.classList.add('single-img');
-            newSingleAbout.classList.add('about-single');
-            newSingleTitle.classList.add('single-title');
-            newSingleArtist.classList.add('single-artist');
+            newSingleImg.classList.add('track-img');
+            newSingleAbout.classList.add('track-about');
+            newSingleTitle.classList.add('track-title');
+            newSingleArtist.classList.add('track-artist');
             newSingleImg.src = song.cover;
             newSingleTitle.textContent = song.title;
             newSingleArtist.textContent = artists.join(', ');
@@ -2688,7 +2666,7 @@ function appendSingle() {
                 }
 
                 updateSong(song);
-                playSong_button.src = 'icons/pause-button.svg';
+                playSong_button.src = 'icons/main-pause-icon.svg';
                 audio.play();
             });
             fragment_singles.appendChild(newSingle);
@@ -2727,12 +2705,12 @@ function appendAllSingles() {
             const newGridAllSingleArtist = document.createElement('div');
 
             newGridAllSingle.classList.add('all-single-grid');
-            newGridAllSingleImg.classList.add('all-single-grid-img');
-            newGridAllSingleAbout.classList.add('all-single-grid-about');
-            newGridAllSingleTitle.classList.add('all-single-grid-title');
-            newGridAllSingleArtist.classList.add('all-single-grid-artist');
+            newGridAllSingleImg.classList.add('track-img');
+            newGridAllSingleAbout.classList.add('track-about');
+            newGridAllSingleTitle.classList.add('track-title');
+            newGridAllSingleArtist.classList.add('track-artist');
 
-            allSingleZagName.textContent = currentArtist;
+            allSingleZagName.textContent = `Синглы ${currentArtist}`;
             newGridAllSingleImg.src = song.cover;
             newGridAllSingleTitle.textContent = song.title;
             newGridAllSingleArtist.textContent = artists.join(', ');
@@ -2807,7 +2785,7 @@ function appendAllSingles() {
             }
 
             updateSong(song);
-            playSong_button.src = 'icons/pause-button.svg';
+            playSong_button.src = 'icons/main-pause-icon.svg';
             audio.play();
             });
         }
@@ -2822,23 +2800,20 @@ const seeSinglesButton = document.querySelector('.checkSingles')
 const singlesMenuClose = document.querySelector('.close-all-single')
 
 seeSinglesButton.addEventListener('click', ()=> {
-    allSinglesMenu.classList.add('active')
     appendAllSingles()
-})
-
-singlesMenuClose.addEventListener('click', ()=> {
-    allSinglesMenu.classList.remove('active')
 })
 
 
 // АЛЬБОМЫ В ПРОФИЛЕ
 const alb = document.querySelector('.alb')
-const sloy = document.querySelector('.sloy')
 
-document.querySelector('.album-tracklist-close').addEventListener('click', ()=> {
-    alb.classList.remove('active')
-    sloy.classList.remove('active')
-})
+const album = document.querySelectorAll('.album')
+
+
+
+// document.querySelector('.album-tracklist-close').addEventListener('click', ()=> {
+//     alb.classList.remove('active')
+// })
 
 
 const albumsGrid = document.querySelector('.albums-grid')
@@ -2857,9 +2832,13 @@ function appendAlbum() {
             const newAlbum = document.createElement('div');
             const newAlbumImg = document.createElement('img');
             const newAlbumTitle = document.createElement('p');
+
             newAlbum.classList.add('album');
             newAlbumTitle.classList.add('album-name');
             
+            newAlbum.classList.add('pane_btn')
+            newAlbum.dataset.tab = ('open-album')
+
             newAlbumImg.src = album.cover;
             newAlbumTitle.textContent = album.title;
             newAlbum.appendChild(newAlbumImg);
@@ -2874,85 +2853,86 @@ function appendAlbum() {
 
             newAlbum.addEventListener('mouseenter', () => { newAlbum.appendChild(albumOnHover) })
             newAlbum.addEventListener('mouseleave', () => { newAlbum.removeChild(albumOnHover) }) 
-            
-            newAlbum.addEventListener('click', () => {
-            albumsOpenGrid.innerHTML = ''; 
-            document.querySelector('.album-cover').src = album.cover;
-            document.querySelector('.album-tracklist-title').textContent = album.title;
-            document.querySelector('.album-tracklist-artist').textContent = album.artists.join(', ');
-            
-            const albumTrackFragment = document.createDocumentFragment();
-            const frozenSongs = [...album.songs]; 
-            const frozenCover = album.cover;
+        
 
-            for (let i = 0; i < frozenSongs.length; i++) {
-                const song = frozenSongs[i];
-                const albumGrid = document.createElement('div');
-                const albumGridImg = document.createElement('img');
-                const albumGridAbout = document.createElement('div');
-                const albumGridTitle = document.createElement('div');
-                const albumGridArtist = document.createElement('div');
-                    
-                albumGrid.classList.add('album-grid');
-                albumGridImg.classList.add('album-grid-img');
-                albumGridAbout.classList.add('about-track-album');
-                albumGridTitle.classList.add('album-track-title');
-                albumGridArtist.classList.add('album-track-artist');
-                    
-                albumGridImg.src = frozenCover;
-                albumGridTitle.textContent = song.title;
-                albumGridArtist.textContent = song.artists.join(', ');
-                    
-                albumGridAbout.appendChild(albumGridTitle);
-                albumGridAbout.appendChild(albumGridArtist);
-                albumGrid.appendChild(albumGridImg);
-                albumGrid.appendChild(albumGridAbout);
+            // newAlbum.addEventListener('click', () => {
+                // alb.style.display = 'block'
+                // albumsOpenGrid.innerHTML = ''; 
+                // document.querySelector('.album-cover').src = album.cover;
+                // document.querySelector('.album-tracklist-title').textContent = album.title;
+                // document.querySelector('.album-tracklist-artist').textContent = album.artists.join(', ');
+                
+                // const albumTrackFragment = document.createDocumentFragment();
+                // const frozenSongs = [...album.songs]; 
+                // const frozenCover = album.cover;
 
-                albumGrid.addEventListener('click', () => {
-                originalPlaylist = [...frozenSongs]; 
-                currentPlaylistCover = frozenCover; 
-
-                if (isShuffled) {
-                    let shuffledList = [...frozenSongs];
-                    const clickedTrack = shuffledList[i];
+                // for (let i = 0; i < frozenSongs.length; i++) {
+                //     const song = frozenSongs[i];
+                //     const albumGrid = document.createElement('div');
+                //     const albumGridImg = document.createElement('img');
+                //     const albumGridAbout = document.createElement('div');
+                //     const albumGridTitle = document.createElement('div');
+                //     const albumGridArtist = document.createElement('div');
                         
-                    for (let m = shuffledList.length - 1; m > 0; m--) {
-                        const j = Math.floor(Math.random() * (m + 1));
-                        [shuffledList[m], shuffledList[j]] = [shuffledList[j], shuffledList[m]];
-                    }
-                    currentPlaylist = shuffledList;
-                    currentSongIndex = currentPlaylist.findIndex(s => s.title === clickedTrack.title);
-                } else {
-                    currentPlaylist = frozenSongs; 
-                    currentSongIndex = i; 
-                }
-                    
-                updateSong(song, frozenCover);
-                playSong_button.src = 'icons/pause-button.svg';
-                audio.play();
-                });
+                //     albumGrid.classList.add('album-grid');
+                //     albumGridImg.classList.add('album-grid-img');
+                //     albumGridAbout.classList.add('about-track-album');
+                //     albumGridTitle.classList.add('album-track-title');
+                //     albumGridArtist.classList.add('album-track-artist');
+                        
+                //     albumGridImg.src = frozenCover;
+                //     albumGridTitle.textContent = song.title;
+                //     albumGridArtist.textContent = song.artists.join(', ');
+                        
+                //     albumGridAbout.appendChild(albumGridTitle);
+                //     albumGridAbout.appendChild(albumGridArtist);
+                //     albumGrid.appendChild(albumGridImg);
+                //     albumGrid.appendChild(albumGridAbout);
 
-                albumTrackFragment.appendChild(albumGrid);
+                //     albumGrid.addEventListener('click', () => {
+                //     originalPlaylist = [...frozenSongs]; 
+                //     currentPlaylistCover = frozenCover; 
 
-                // ТРЕК В АЛЬБОМЕ ПРИ НАВЕДЕНИИ
-                const albumGridOnHover = document.createElement('div')
-                const albumGridOnHoverImg = document.createElement('img')
-                albumGridOnHover.classList.add('albumTrackOnHover')
-                albumGridOnHoverImg.src = 'icons/play-album.svg'
-                albumGridOnHover.appendChild(albumGridOnHoverImg)
+                //     if (isShuffled) {
+                //         let shuffledList = [...frozenSongs];
+                //         const clickedTrack = shuffledList[i];
+                            
+                //         for (let m = shuffledList.length - 1; m > 0; m--) {
+                //             const j = Math.floor(Math.random() * (m + 1));
+                //             [shuffledList[m], shuffledList[j]] = [shuffledList[j], shuffledList[m]];
+                //         }
+                //         currentPlaylist = shuffledList;
+                //         currentSongIndex = currentPlaylist.findIndex(s => s.title === clickedTrack.title);
+                //     } else {
+                //         currentPlaylist = frozenSongs; 
+                //         currentSongIndex = i; 
+                //     }
+                        
+                //     updateSong(song, frozenCover);
+                //     playSong_button.src = 'icons/main-pause-icon.svg';
+                //     audio.play();
+                //     });
 
-                albumGrid.addEventListener('mouseenter', ()=> {
-                    albumGrid.appendChild(albumGridOnHover)
-                })
+                //     albumTrackFragment.appendChild(albumGrid);
 
-                albumGrid.addEventListener('mouseleave', ()=> {
-                    albumGrid.removeChild(albumGridOnHover)
-                }) 
-            }
-            albumsOpenGrid.append(albumTrackFragment); 
-            sloy.classList.add('active')
-            alb.classList.add('active')
-            });
+                //     // ТРЕК В АЛЬБОМЕ ПРИ НАВЕДЕНИИ
+                //     const albumGridOnHover = document.createElement('div')
+                //     const albumGridOnHoverImg = document.createElement('img')
+                //     albumGridOnHover.classList.add('albumTrackOnHover')
+                //     albumGridOnHoverImg.src = 'icons/play-album.svg'
+                //     albumGridOnHover.appendChild(albumGridOnHoverImg)
+
+                //     albumGrid.addEventListener('mouseenter', ()=> {
+                //         albumGrid.appendChild(albumGridOnHover)
+                //     })
+
+                //     albumGrid.addEventListener('mouseleave', ()=> {
+                //         albumGrid.removeChild(albumGridOnHover)
+                //     }) 
+                // }
+                // albumsOpenGrid.append(albumTrackFragment); 
+                // alb.classList.add('active')
+            // });
 
             addedCount++;
         }
@@ -2966,6 +2946,8 @@ function appendAlbum() {
         }
     }
 }
+
+
 
 
 // ВСЕ АЛЬБОМЫ
@@ -2992,7 +2974,7 @@ function appendAllAlbums() {
 
             newGridAllAlbumImg.src = album.cover
             newGridAllAlbumTitle.textContent = album.title
-            allAlbumZagName.textContent = artistProfileName.textContent
+            allAlbumZagName.textContent = `Альбомы ${currentArtist}`
 
             newGridAllAlbum.appendChild(newGridAllAlbumImg)
             newGridAllAlbum.appendChild(newGridAllAlbumTitle)
@@ -3079,12 +3061,12 @@ function appendAllAlbums() {
                                 audio.pause();
                                 const img = albumGrid.querySelector('.albumTrackOnHover img');
                                 if (img) img.src = 'icons/play-album.svg';
-                                playSong_button.src = 'icons/play-button.svg';
+                                playSong_button.src = 'icons/main-play-icon.svg';
                             } else {
                                 audio.play();
                                 const img = albumGrid.querySelector('.albumTrackOnHover img');
                                 if (img) img.src = 'icons/pause-album.svg';
-                                playSong_button.src = 'icons/pause-button.svg';
+                                playSong_button.src = 'icons/main-pause-icon.svg';
                             }
                             return;
                         }
@@ -3125,7 +3107,7 @@ function appendAllAlbums() {
                         if (currentImg) currentImg.src = 'icons/pause-album.svg';
                         
                         updateSong(song, frozenCover);
-                        playSong_button.src = 'icons/pause-button.svg';
+                        playSong_button.src = 'icons/main-pause-icon.svg';
                         audio.play();
                     });
 
@@ -3133,9 +3115,6 @@ function appendAllAlbums() {
                 }
                 
                 albumsOpenGrid.append(albumTrackFragment); 
-                
-                if (sloy) { sloy.classList.add('active'); sloy.style.zIndex = '2000'; }
-                if (alb) { alb.classList.add('active'); alb.style.zIndex = '2001'; }
             });
 
             // АЛЬБОМ В МЕНЮ ПРИ НАВЕДЕНИИ
@@ -3157,10 +3136,9 @@ function appendAllAlbums() {
     allAlbumsGrid.append(allAlbumsGridFragment)
 }
 
-document.querySelector('.album-tracklist-close').addEventListener('click', ()=> {
-    alb.classList.remove('active')
-    sloy.classList.remove('active')
-})
+// document.querySelector('.album-tracklist-close').addEventListener('click', ()=> {
+//     alb.classList.remove('active')
+// })
 
 
 // МЕНЮ С АЛЬБОМАМИ
@@ -3169,12 +3147,7 @@ const closeAllAlbumsMenu = document.querySelector('.close-all-album')
 const seeAlbums = document.querySelector('.checkAlbums')
 
 seeAlbums.addEventListener('click', ()=> {
-    allAlbumsMenu.classList.add('active')
     appendAllAlbums()
-})
-
-closeAllAlbumsMenu.addEventListener('click', ()=> {
-    allAlbumsMenu.classList.remove('active')
 })
 
 
@@ -3182,8 +3155,7 @@ closeAllAlbumsMenu.addEventListener('click', ()=> {
 function nextSong() {
     if (currentSongIndex >= currentPlaylist.length - 1) {
         if (audio.ended) {
-            playSong_button.src = 'icons/play-button.svg';
-            if (miniPlayBtn) miniPlayBtn.src = 'icons/play-button.svg';
+            playSong_button.src = 'icons/main-play-icon.svg';
         }
         return;
     } else {
@@ -3200,8 +3172,7 @@ function nextSong() {
         }
     });
 
-    playSong_button.src = 'icons/pause-button.svg';
-    if (miniPlayBtn) miniPlayBtn.src = 'icons/pause-button.svg';
+    playSong_button.src = 'icons/main-pause-icon.svg';
     
     updateSong(currentPlaylist[currentSongIndex], currentPlaylistCover);
     audio.play();
@@ -3229,8 +3200,7 @@ function prevSong() {
         currentSongIndex--;
         
         // Синхронизируем иконки плеера на паузу
-        playSong_button.src = 'icons/pause-button.svg';
-        if (miniPlayBtn) miniPlayBtn.src = 'icons/pause-button.svg';
+        playSong_button.src = 'icons/main-pause-icon.svg';
 
         updateSong(currentPlaylist[currentSongIndex], currentPlaylistCover);
         audio.play();
@@ -3245,7 +3215,8 @@ prevSong_button.addEventListener('click', prevSong)
 
 
 // ПЕРЕКЛЮЧЕНИЕ МЕЖДУ БЛОКАМИ
-const buttons = document.querySelectorAll('.panel_btn')
+const buttons = document.querySelectorAll('.pane_btn')
+const NavButtons = document.querySelectorAll('.panel_btn')
 const panes = document.querySelectorAll('.pane')
 const newPanes = document.querySelectorAll('.new-pane')
 
@@ -3254,11 +3225,7 @@ buttons.forEach(button => {
         buttons.forEach(button => button.classList.remove('active'))
         panes.forEach(pane => pane.classList.remove('active'))
 
-        artist_click.classList.remove('active')
-
-        newPanes.forEach(newPane => {
-            newPane.classList.remove('active')
-        })
+        // artist_click.classList.remove('active')
 
         button.classList.add('active')
 
@@ -3267,15 +3234,29 @@ buttons.forEach(button => {
 
         if (targetPane) {
             targetPane.classList.add('active')
-
-            if (targetId != 'audioplayer') {
-                miniPlayer.style.display = 'block'
-            } else {
-                miniPlayer.style.display = 'none'
-            }
         }
     })
 })
+
+NavButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        NavButtons.forEach(button => button.classList.remove('active'))
+        panes.forEach(pane => pane.classList.remove('active'))
+
+        artist_click.classList.remove('active')
+
+        button.classList.add('active')
+
+        const targetId = button.getAttribute('data-tab')
+        const targetPane = document.getElementById(targetId)
+
+        if (targetPane) {
+            targetPane.classList.add('active')
+        }
+    })
+})
+
+
 
 
 // ОБРАБОТЧИК КНОПКИ MIX
@@ -3285,7 +3266,7 @@ mixSong_button.addEventListener('click', () => {
     // Переключаем логическое состояние перемешивания (вкл/выкл)
     isShuffled = !isShuffled;
 
-    // Находим все кнопки перемешивания на странице (в главном плеере и в мини-плеере)
+    // Находим все кнопки перемешивания на странице
     const allMixButtons = document.querySelectorAll('.mix_songs_button');
 
     if (isShuffled) {
@@ -3305,8 +3286,8 @@ mixSong_button.addEventListener('click', () => {
         // Синхронно подсвечиваем и меняем иконки на активные у ВСЕХ кнопок mix на странице
         allMixButtons.forEach(item => {
             item.classList.add('shuffled-active');
-            if (item.src && item.src.includes('mix-button.svg')) {
-                item.src = 'icons/mix-button-active.svg';
+            if (item.src && item.src.includes('mix-icon.svg')) {
+                item.src = 'icons/mix-icon-active.svg';
             }
         });
 
@@ -3324,28 +3305,18 @@ mixSong_button.addEventListener('click', () => {
         // Убираем подсветку и возвращаем дефолтные иконки у ВСЕХ кнопок mix
         allMixButtons.forEach(item => {
             item.classList.remove('shuffled-active');
-            if (item.src && item.src.includes('mix-button-active.svg')) {
-                item.src = 'icons/mix-button.svg';
+            if (item.src && item.src.includes('mix-icon-active.svg')) {
+                item.src = 'icons/mix-icon.svg';
             }
         });
     }
 });
 
 
-// СИНХРОНИЗАЦИЯ КНОПОК МИНИ-ПЛЕЕРА С БОЛЬШИМ ПЛЕЕРОМ
-if (miniPlayBtn) miniPlayBtn.addEventListener('click', (e) => { e.stopPropagation(); playSong_button.click(); });
-if (miniNextBtn) miniNextBtn.addEventListener('click', (e) => { e.stopPropagation(); nextSong_button.click(); });
-if (miniPrevBtn) miniPrevBtn.addEventListener('click', (e) => { e.stopPropagation(); prevSong_button.click(); });
-if (miniMixBtn) miniMixBtn.addEventListener('click', (e) => { e.stopPropagation(); mixSong_button.click(); });
-if (miniRepeatBtn) miniRepeatBtn.addEventListener('click', (e) => { e.stopPropagation(); repeatSong_button.click(); });
-if (miniVolumeBtn) miniVolumeBtn.addEventListener('click', (e) => { e.stopPropagation(); volume_play_button.click(); });
-
-
 // СИНХРОНИЗАЦИЯ ИКОНОК И СОСТОЯНИЙ ПРИ ИЗМЕНЕНИИ КЛАССОВ И ПОТОКА
 audio.addEventListener('play', () => {
-    playSong_button.src = 'icons/pause-button.svg';
-    if (miniPlayBtn) miniPlayBtn.src = 'icons/pause-button.svg';
-    
+    playSong_button.src = 'icons/main-pause-icon.svg';
+
     const trackActive = document.querySelector('.track.track-active .onItemHoverTrack img');
     if (trackActive) trackActive.src = 'icons/pause-track.svg';
     
@@ -3362,9 +3333,8 @@ audio.addEventListener('play', () => {
 
 
 audio.addEventListener('pause', () => {
-    playSong_button.src = 'icons/play-button.svg';
-    if (miniPlayBtn) miniPlayBtn.src = 'icons/play-button.svg';
-    
+    playSong_button.src = 'icons/main-play-icon.svg';
+
     const trackActive = document.querySelector('.track.track-active .onItemHoverTrack img');
     if (trackActive) trackActive.src = 'icons/play-track.svg';
     
@@ -3379,35 +3349,6 @@ audio.addEventListener('pause', () => {
     if (allSingleActive) allSingleActive.src = 'icons/play-profile-single.svg';
 });
 
-
-// Дополнительное обновление прогресса и таймеров для мини-плеера в фоне
-function moveMiniProgress() {
-    if (!audio.paused) {
-        if (miniProgress) miniProgress.value = audio.currentTime;
-        if (miniCurrentTime) miniCurrentTime.innerHTML = sToStr(Math.round(audio.currentTime));
-        if (miniDuration) miniDuration.innerHTML = sToStr(Math.round(audio.duration));
-    }
-}
-setInterval(moveMiniProgress, 1000);
-
-
-if (miniProgress) {
-    // --- ДОБАВЛЕНО: Блокируем клик на самом ползунке, чтобы не открывался большой плеер ---
-        miniProgress.addEventListener('click', function(e) {
-        e.stopPropagation(); 
-    });
-
-    // Добавляем параметр (e) в функцию
-    miniProgress.addEventListener('change', function(e) {
-        e.stopPropagation(); // <-- ДОБАВЛЕНО: останавливаем всплытие клика к miniPlayer
-        audio.currentTime = miniProgress.value;
-    });
-    
-    // Также добавим блокировку на событие input (когда ползунок тащат мышкой)
-        miniProgress.addEventListener('input', function(e) {
-        e.stopPropagation(); // <-- ДОБАВЛЕНО: предотвращает открытие плеера в процессе перетаскивания
-    });
-}
 
 
 // СИСТЕМНОЕ СОБЫТИЕ ОКОНЧАНИЯ ТРЕКА
@@ -3428,25 +3369,11 @@ repeatSong_button.addEventListener('click', () => {
     // Переключаем логическое состояние (вкл/выкл)
     isRepeated = !isRepeated;
 
-    // Находим все кнопки повтора на странице (в главном плеере и в мини-плеере)
-    const allRepeatButtons = document.querySelectorAll('.repeat_song_button');
-
-    allRepeatButtons.forEach(item => {
-        if (isRepeated) {
-        item.classList.add('repeat-active');
-        
-        // ИСПРАВЛЕНО: Проверяем реальное название файла repeat-button или дефолтное loop-button
-        if (item.src && (item.src.includes('repeat-button.svg') || item.src.includes('loop-button.svg'))) {
-            item.src = item.src.includes('repeat-button.svg') ? 'icons/repeat-button-active.svg' : 'icons/loop-button-active.svg';
-        }
-        } else {
-        item.classList.remove('repeat-active');
-        
-        if (item.src && (item.src.includes('repeat-button-active.svg') || item.src.includes('loop-button-active.svg'))) {
-            item.src = item.src.includes('repeat-button-active.svg') ? 'icons/repeat-button.svg' : 'icons/loop-button.svg';
-        }
-        }
-    });
+    if (isRepeated) {
+        repeatSong_button.src = 'icons/loop-icon-active.svg'
+    } else {
+        repeatSong_button.src = 'icons/loop-icon.svg'
+    }
 });
 
 

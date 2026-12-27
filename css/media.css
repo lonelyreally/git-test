@@ -1,0 +1,82 @@
+@media (max-width: 1700px) {
+    .all-albums__grid {
+    grid-template-columns: repeat(4, 260px);
+    
+}
+}
+
+@media (max-width: 1460px) {
+    .all-albums__grid {
+    grid-template-columns: repeat(3, 260px);
+}
+}
+
+@media (max-width: 1180px) {
+    .all-albums__grid, .albums-grid {
+    grid-template-columns: repeat(2, 260px);
+}
+}
+
+@media (max-width: 890px) {
+    .all-albums__grid, .albums-grid {
+    grid-template-columns: repeat(1, 260px);
+}
+}
+
+@media (max-width: 1645px) {
+    .artists {
+    grid-template-columns: repeat(7, 150px);
+}
+}
+
+@media (max-width: 1475px) {
+    .artists {
+        grid-template-columns: repeat(6, 150px);
+    }
+}
+
+@media (max-width: 1305px) {
+    .artists {
+    grid-template-columns: repeat(5, 150px);
+}
+}
+
+@media (max-width: 1135px) {
+    .artists {
+    grid-template-columns: repeat(4, 150px);
+}
+}
+
+@media (max-width: 965px) {
+    .artists {
+    grid-template-columns: repeat(3, 150px);
+}
+}
+
+@media (max-width: 795px) {
+    .artists {
+    grid-template-columns: repeat(2, 150px);
+}
+}
+
+@media (max-width: 625px) {
+    .artists {
+    grid-template-columns: repeat(1, 150px);
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

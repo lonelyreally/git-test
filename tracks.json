@@ -1,0 +1,1565 @@
+[
+    {
+        "cover": "images/oxid-proz--fashion_hoe.webp",
+        "title": "Fashion Hoe",
+        "artist_1": "Øxid",
+        "artist_2": "Pröz",
+        "audio": "albums/Pröz/Rich_Ruined/audio/oxid-proz--fashion_hoe.mp3"
+    },
+    {
+        "cover": "images/p6inkillr--forever.webp",
+        "title": "FOREVER",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr--forever.mp3"
+    },
+    {
+        "cover": "images/444pluto-prvttyscrzz--panic.webp",
+        "title": "PANIC!",
+        "artist_1": "444pluto",
+        "artist_2": "prvttyscrzz",
+        "audio": "audio/444pluto-prvttyscrzz--panic.mp3"
+    },
+    {
+        "cover": "images/ёarly--if_i_ever_leave_u.webp",
+        "title": "if i ever leave u",
+        "artist_1": "`ёarly",
+        "audio": "audio/ёarly--if_i_ever_leave_u.m4a"
+    },
+    {
+        "cover": "images/ева-киллер-мая-койка-ника-кабина--катавашоджо.webp",
+        "title": "катавашоджо",
+        "artist_1": "ева киллер",
+        "artist_2": "мая койка",
+        "artist_3": "ника кабина",
+        "audio": "audio/ева-киллер-мая-койка-ника-кабина--катавашоджо.mp3"
+    },
+    {
+        "cover": "images/ева-киллер-мая-койка-ника-кабина--собакам_тут_не_место.webp",
+        "title": "собакам тут не место",
+        "artist_1": "ева киллер",
+        "artist_2": "мая койка",
+        "artist_3": "ника кабина",
+        "audio": "audio/ева-киллер-мая-койка-ника-кабина--собакам_тут_не_место.m4a"
+    },
+    {
+        "cover": "images/huzzy-b--любовь_война.webp",
+        "title": "любовь / война",
+        "artist_1": "huzzy b",
+        "audio": "audio/huzzy-b--любовь_война.m4a"
+    },
+    {
+        "cover": "images/444pluto-prvttyscrzz--not_love.webp",
+        "title": "NOT LOVE",
+        "artist_1": "444pluto",
+        "artist_2": "prvttyscrzz",
+        "audio": "audio/444pluto-prvttyscrzz--not_love.mp3"
+    },
+    {
+        "cover": "images/upvampin--rock_it.webp",
+        "title": "ROCK IT!",
+        "artist_1": "UpVampin",
+        "audio": "audio/upvampin--rock_it.mp3"
+    },
+    {
+        "cover": "images/clover--oh_my.webp",
+        "title": "oh my",
+        "artist_1": "Clover!",
+        "audio": "audio//clover--oh_my.mp3"
+    },
+    {
+        "cover": "images/444pluto-draven--dying.webp",
+        "title": "DYING",
+        "artist_1": "444pluto",
+        "artist_2": "draven",
+        "audio": "audio/444pluto-draven--dying.mp3"
+    },
+    {
+        "cover": "images/cr0t0n-cant_tell_you.webp",
+        "title": "Cant Tell You",
+        "artist_1": "CR0T0N",
+        "audio": "audio/cr0t0n--cant_tell_you.mp3"
+    },
+    {
+        "cover": "images/cr0t0n--work_my_ass_off.webp",
+        "title": "Work My Ass Off ",
+        "artist_1": "CR0T0N",
+        "audio": "audio/cr0t0n--work_my_ass_off.mp3"
+    },
+    {
+        "cover": "images/cr0t0n-draven--admit.webp",
+        "title": "ADMIT ",
+        "artist_1": "CR0T0N",
+        "artist_2": "draven",
+        "audio": "audio/cr0t0n-draven--admit.mp3"
+    },
+    {
+        "cover": "images/cr0t0n--cut_em_off_shut_em_up.webp",
+        "title": "CUT EM OFF SHUT EM UP",
+        "artist_1": "CR0T0N",
+        "audio": "audio/cr0t0n--cut_em_off_shut_em_up.mp3"
+    },
+    {
+        "cover": "images/cr0t0n--only_you.webp",
+        "title": "ONLY YOU!",
+        "artist_1": "CR0T0N",
+        "audio": "audio/cr0t0n--only_you.mp3"
+    },
+    {
+        "cover": "images/cr0t0n-afterdrk--stream_it.webp",
+        "title": "STREAM IT!",
+        "artist_1": "CR0T0N",
+        "artist_2": "AfterDRK",
+        "audio": "audio/cr0t0n-afterdrk--stream_it.mp3"
+    },
+    {
+        "cover": "images/RJ Pasin, Odetari, 9lives - DNA.webp",
+        "title": "DNA",
+        "artist_1": "RJ Pasin",
+        "artist_2": "Odetari",
+        "artist_3": "9lives",
+        "audio": "audio/RJPasin-Odetari-9lives--DNA.m4a"
+    },
+    {
+        "cover": "images/iamsodead, LooveX, dollreal, dethkitty, pavlos - i just want ur love.webp",
+        "title": "i just want ur love",
+        "artist_1": "iamsodead",
+        "artist_2": "LooveX",
+        "artist_3": "dollreal",
+        "artist_4": "dethkitty",
+        "artist_5": "pavlos",
+        "audio": "audio/iamsodead-LooveX-dollreal-dethkitty-pavlos--i_just_want_ur_love.m4a"
+    },
+    {
+        "cover": "images/keijo! - haRLeM sHakE.webp",
+        "title": "haRLeM sHakE",
+        "artist_1": "keijo!",
+        "audio": "audio/keijo!--haRLeM_sHakE.m4a"
+    },
+    {
+        "cover": "images/AKITARI - Trone.webp",
+        "title": "Trone",
+        "artist_1": "AKITARI",
+        "audio": "audio/AKITARI--Trone.mp3"
+    },
+    {
+        "cover": "images/Denya8, 2kizz - Болгарка.webp",
+        "title": "Болгарка",
+        "artist_1": "Denya8",
+        "artist_2": "2kizz",
+        "audio": "audio/Denya8-2kizz--Болгарка.mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "у6лАжаЙ м3Ня (speed up)",
+        "artist_1": "fluksa",
+        "artist_2": "kodokunahoroshi",
+        "artist_3": "лиля водкина",
+        "audio": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/audio/fluksa-kodokunahoroshi-лиляводкина--у6лАжаЙ_м3Ня_(speed_up).mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "06Ит3лЬ (speed up)",
+        "artist_1": "fluksa",
+        "artist_2": "kodokunahoroshi",
+        "audio": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/audio/fluksa-kodokunahoroshi--06Ит3лЬ_(speed_up).mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "ФЛЮКСА ФЛОУ",
+        "artist_1": "VanHellsing",
+        "artist_2": "fluksa",
+        "audio": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/audio/VanHellsing-fluksa--ФЛЮКСА_ФЛОУ.mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "нервоз (remix)",
+        "artist_1": "fluksa",
+        "artist_2": "hisp",
+        "audio": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/audio/fluksa-hisp--нервоз_(remix).mp3"
+    },
+    {
+        "cover": "images/44neverluv - Заново.webp",
+        "title": "Заново",
+        "artist_1": "44neverluv",
+        "audio": "audio/44neverluv--Заново.mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "gazz =) (speed up)",
+        "artist_1": "fluksa",
+        "audio": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/audio/fluksa--gazz_=)_(speed_up).mp3"
+    },
+    {
+        "cover": "albums/fluksa/НАСИЛИЕ_ТОЖЕ_ЛЮБОВЬ/НАСИЛИЕ_ТОЖЕ_ЛЮБОВЬ.webp",
+        "title": "мерзость (speed up)",
+        "artist_1": "fluksa",
+        "audio": "audio/.mp3"
+    },
+    {
+        "cover": "albums/fluksa/НАСИЛИЕ_ТОЖЕ_ЛЮБОВЬ/НАСИЛИЕ_ТОЖЕ_ЛЮБОВЬ.webp",
+        "title": "kожа†kости",
+        "artist_1": "fluksa",
+        "artist_2": "лиля водкина",
+        "audio": "audio/.mp3"
+    },
+    {
+        "cover": "images/draven - NEED IT.webp",
+        "title": "NEED IT",
+        "artist_1": "draven",
+        "audio": "audio/draven--NEED_IT.m4a"
+    },
+    {
+        "cover": "images/asteria - LETASTERIACOMEHOME.webp",
+        "title": "#LETASTERIACOMEHOME",
+        "artist_1": "asteria",
+        "audio": "audio/asteria--LETASTERIACOMEHOME.mp3"
+    },
+    {
+        "cover": "images/par1ah, blazze - 4етЫрЕ к0р0ля.webp",
+        "title": "4етЫрЕ к0р0ля",
+        "artist_1": "par1ah",
+        "artist_2": "blazze?",
+        "audio": "audio/par1ah-blazze--4етЫрЕ_к0р0ля.mp3"
+    },
+    {
+        "cover": "images/dmtboy - на твоих похоронах.webp",
+        "title": "на твоих похоронах",
+        "artist_1": "dmtboy",
+        "audio": "audio/dmtboy--на_твоих_похоронах.mp3"
+    },
+    {
+        "cover": "images/YNG ERETIK - WOW.webp",
+        "title": "WOW!¡!",
+        "artist_1": "YNG ERETIK",
+        "audio": "audio/YNG_ERETIK--WOW.mp3"
+    },
+    {
+        "cover": "images/pyatno - болен.webp",
+        "title": "болен",
+        "artist_1": "pyatno",
+        "audio": "audio/pyatno--болен.mp3"
+    },
+    {
+        "cover": "images/6arelyhuman - BLOODSUCKER.webp",
+        "title": "BLOODSUCKER",
+        "artist_1": "6arelyhuman",
+        "audio": "audio/6arelyhuman--BLOODSUCKER.mp3"
+    },
+    {
+        "cover": "images/blazze, 24mirai, 24neverlyn - my ded is dead.webp",
+        "title": "my ded is dead",
+        "artist_1": "blazze?",
+        "artist_2": "24mirai",
+        "artist_3": "24neverlyn",
+        "audio": "audio/blazze-24mirai-24neverlyn--me_ded_is_deaD.mp3"
+    },
+    {
+        "cover": "images/Vyzer, Clover! - DROP IT LOW.webp",
+        "title": "DROP IT LOW",
+        "artist_1": "Vyzer",
+        "artist_2": "Clover!",
+        "audio": "audio/Vyzer-Clover--DROP_IT_LOW.mp3"
+    },
+    {
+        "cover": "images/dmtboy - МЕНЯЮ ПОГОДУ.webp",
+        "title": "МЕНЯЮ ПОГОДУ",
+        "artist_1": "dmtboy",
+        "audio": "audio/dmtboy-МЕНЯЮ_ПОГОДУ.mp3"
+    },
+    {
+        "cover": "images/clout - BIOS.webp",
+        "title": "BIOS",
+        "artist_1": "clout",
+        "audio": "audio/clout--BIOS.mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "rainbowkiss (solo)",
+        "artist_1": "fluksa",
+        "audio": "audio/fluksa--rainbowkiss_(solo).mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "кАSаLся X_x (speed up)",
+        "artist_1": "fluksa",
+        "artist_2": "kodokunahoroshi",
+        "audio": "audio/fluksa-kodokunahoroshi--кАSаLся_X_x_(speed_up).mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "твоякровь^^",
+        "artist_1": "fluksa",
+        "audio": "audio/fluksa--твоякровь.mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "кл3йм0",
+        "artist_1": "blazze?",
+        "artist_2": "fluksa",
+        "audio": "audio/blazze-fluksa--кл3йм0.mp3"
+    },
+    {
+        "cover": "images/woee33 - Bluetooth.webp",
+        "title": "Bluetooth",
+        "artist_1": "woee33",
+        "audio": "audio/woee33--Bluetooth.mp3"
+    },
+    {
+        "cover": "images/keijo! - hAbibi.webp",
+        "title": "hAbibi",
+        "artist_1": "keijo!",
+        "audio": "audio/keijo--hAbibi.mp3"
+    },
+    {
+        "cover": "images/blazze - BXZDNX.webp",
+        "title": "BXZDNX",
+        "artist_1": "blazze?",
+        "audio": "audio/blazze--BXZDNX.mp3"
+    },
+    {
+        "cover": "albums/asteria/7_DAYS_TO_DIE/7_DAYS_TO_DIE.webp",
+        "title": "CAN’T TAKE MY SWAG",
+        "artist_1": "asteria",
+        "audio": "audio/asteria--CANT_TAKE_MY_SWAG.mp3"
+    },
+    {
+        "cover": "images/VeucroX - IDENTITIES.webp",
+        "title": "IDENTITIES",
+        "artist_1": "VeucroX",
+        "audio": "audio/VeucroX--IDENTITIES.mp3"
+    },
+    {
+        "cover": "images/GASPXR - CIRCUS CIRCUS!.webp",
+        "title": "CIRCUS CIRCUS!",
+        "artist_1": "GASPXR",
+        "audio": "audio/GASPXR--CIRCUS_CIRCUS.mp3"
+    },
+    {
+        "cover": "images/6wounds - XIAOMI.webp",
+        "title": "XIAOMI",
+        "artist_1": "6wounds",
+        "audio": "audio/6wounds--XIAOMI.ogg"
+    },
+    {
+        "cover": "images/asteria - OUT OF BODY.webp",
+        "title": "OUT OF BODY",
+        "artist_1": "asteria",
+        "audio": "audio/asteria--OUT_OF_BODY.mp3"
+    },
+    {
+        "cover": "images/6wounds - Я СКУЧАЮ.webp",
+        "title": "Я СКУЧАЮ",
+        "artist_1": "6wounds",
+        "audio": "audio/6wounds-Я_СКУЧАЮ.ogg"
+    },
+    {
+        "cover": "images/Odetari - I’M A BLACKHOLE (STAR).webp",
+        "title": "I’M A BLACKHOLE (STAR)",
+        "artist_1": "Odetari",
+        "audio": "audio/Odetari--IM_A_BLACKHOLE_(STAR).mp3"
+    },
+    {
+        "cover": "albums/fluksa/SПИД_&_UNAREKSИЯ_2/SПИД_&_UNAREKSИЯ_2.webp",
+        "title": "ph.com",
+        "artist_1": "blazze?",
+        "artist_2": "fluksa",
+        "audio": "audio/blazze-fluksa--phcom.mp3"
+    },
+    {
+        "cover": "images/p6inkillr - MESMERIZE.webp",
+        "title": "MESMERIZE",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr--MESMERIZE.m4a"
+    },
+    {
+        "cover": "images/p6inkillr - TIME LAPSE.webp",
+        "title": "TIME LAPSE",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr--TIME_LAPSE.mp3"
+    },
+    {
+        "cover": "images/6wounds - I HATE MYSELF.webp",
+        "title": "I HATE MYSELF",
+        "artist_1": "6wounds",
+        "audio": "audio/6wounds--I_HATE_MYSELF.ogg"
+    },
+    {
+        "cover": "images/p6inkillr - MASQUERADE.webp",
+        "title": "MASQUERADE",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr--MASQUERADE.mp3"
+    },
+    {
+        "cover": "images/GASPXR - SIT ON MY FACE.webp",
+        "title": "SIT ON MY FACE!",
+        "artist_1": "GASPXR",
+        "audio": "audio/GASPXR--SIT_ON_MY_FACE.mp3"
+    },
+    {
+        "cover": "images/блэйзи, alreadytrash - КЛЫКИ.webp",
+        "title": "КЛЫКИ",
+        "artist_1": "блэйзи?",
+        "artist_2": "alreadytrash",
+        "audio": "audio/блэйзи-alreadytrash--КЛЫКИ.m4a"
+    },
+    {
+        "cover": "images/блэйзи - вода тебе не поможет.webp",
+        "title": "вода тебе не поможет",
+        "artist_1": "блэйзи?",
+        "audio": "audio/блэйзи--вода_тебе_не_поможет.mp3"
+    },
+    {
+        "cover": "images/rompy - B0G4.webp",
+        "title": "//B0G4",
+        "artist_1": "rompy",
+        "audio": "audio/rompy--B0G4.mp3"
+    },
+    {
+        "cover": "images/блэйзи - XFXX.webp",
+        "title": "XFXX",
+        "artist_1": "блэйзи?",
+        "audio": "audio/блэйзи--XFXX.m4a"
+    },
+    {
+        "cover": "images/9mice - Henny+.webp",
+        "title": "Honey Bunny",
+        "artist_1": "9mice",
+        "audio": "audio/9mice--Honey_Bunny.mp3"
+    },
+    {
+        "cover": "images/fever lie, rompy - М3ТР0Н0М.webp",
+        "title": "М3ТР0Н0М",
+        "artist_1": "fever lie",
+        "artist_2": "rompy",
+        "audio": "audio/feverlie-rompy--М3ТР0Н0М.mp3"
+    },
+    {
+        "cover": "albums/fever_lie/М3Т4М0РФ0З/М3Т4М0РФ0З.webp",
+        "title": "Т3МНЫ3 МЫСЛ1",
+        "artist_1": "fever lie",
+        "audio": "albums/fever_lie/М3Т4М0РФ0З/audio/fever-lie--т3мны3_мысл1.mp3"
+    },
+    {
+        "cover": "albums/fever_lie/М3Т4М0РФ0З/М3Т4М0РФ0З.webp",
+        "title": "М0Н4СТЫРЬ",
+        "artist_1": "fever lie",
+        "audio": "albums/fever_lie/М3Т4М0РФ0З/audio/fever-lie--мон4стырь.mp3"
+    },
+    {
+        "cover": "images/блэйзи - ОЧЕНЬ ЗЛОЙ.webp",
+        "title": "ОЧЕНЬ ЗЛОЙ",
+        "artist_1": "блэйзи?",
+        "audio": "audio/блэйзи--ОЧЕНЬ_ЗЛОЙ.mp3"
+    },
+    {
+        "cover": "images/Odetari - NEVER A MEMORY.webp",
+        "title": "NEVER A MEMORY",
+        "artist_1": "Odetari",
+        "audio": "audio/Odetari--NEVER_A_MEMORY.mp3"
+    },
+    {
+        "cover": "images/never die, дима фефилов - запчасти.webp",
+        "title": "запчасти",
+        "artist_1": "never die",
+        "artist_2": "дима фефилов",
+        "audio": "audio/neverdie-димафефилов--запчасти.mp3"
+    },
+    {
+        "cover": "images/Clover!, yngbless - моя сука (moya suka).webp",
+        "title": "моя сука (moya suka)",
+        "artist_1": "Clover!",
+        "artist_2": "yngbless",
+        "audio": "audio/Clover!, yngbless - моя сука (moya suka).mp3"
+    },
+    {
+        "cover": "images/Clover!, Eva - OMG.webp",
+        "title": "OMG",
+        "artist_1": "Clover!",
+        "artist_2": "Eva",
+        "audio": "audio/Clover!, Eva - OMG.m4a"
+    },
+    {
+        "cover": "albums/rompy/mixgore_2/mixgore_2.webp",
+        "title": "//taneц",
+        "artist_1": "rompy",
+        "audio": "albums/rompy/mixgore_2/audio/rompy-taneц.mp3"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - head to toe.webp",
+        "title": "head to toe",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - head to toe.m4a"
+    },
+    {
+        "cover": "images/asteria--SEXY_GIRL.webp",
+        "title": "SEXY GIRL",
+        "artist_1": "asteria",
+        "audio": "audio/asteria - SEXY GIRL.m4a"
+    },
+    {
+        "cover": "images/d3r, kets4eki - NO FLIRTS.webp",
+        "title": "NO FLIRTS",
+        "artist_1": "d3r",
+        "artist_2": "kets4eki",
+        "audio": "audio/d3r, kets4eki - NO FLIRTS.m4a"
+    },
+    {
+        "cover": "images/Clover! - GOIN DUMB!.webp",
+        "title": "GOIN DUMB!",
+        "artist_1": "Clover!",
+        "audio": "audio/Clover! - GOIN DUMB!.m4a"
+    },
+    {
+        "cover": "images/asteria - BAD FOR YOU.webp",
+        "title": "BAD FOR YOU",
+        "artist_1": "asteria",
+        "audio": "audio/asteria--BAD_FOR_YOU.ogg"
+    },
+    {
+        "cover": "images/xaduma, Vyzer - DOWN&DIRTY.webp",
+        "title": "DOWN&DIRTY",
+        "artist_1": "xaduma",
+        "artist_2": "Vyzer",
+        "audio": "audio/xaduma, Vyzer - DOWN&DIRTY.mp3"
+    },
+    {
+        "cover": "images/444pluto, kets4eki, HAR$h - SIP THAT!.webp",
+        "title": "SIP THAT!",
+        "artist_1": "444pluto",
+        "artist_2": "kets4eki",
+        "artist_3": "HAR$h",
+        "audio": "audio/444pluto, kets4eki, HAR$h - SIP THAT!.mp3"
+    },
+    {
+        "cover": "images/d3r - red flag.webp",
+        "title": "red flag",
+        "artist_1": "d3r",
+        "audio": "audio/d3r - red flag.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki  - i don’t care.webp",
+        "title": "i don’t care",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - i don’t care.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki  - serotonin.webp",
+        "title": "serotonin",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - serotonin.mp3"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki  - no_more.webp",
+        "title": "no_more",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - no_more.mp3"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki  - laughin to the bank.webp",
+        "title": "laughin to the bank",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - laughin to the bank.mp3"
+    },
+    {
+        "cover": "albums/clout/ОКО/ОКО.webp",
+        "title": "Миром правит",
+        "artist_1": "clout",
+        "audio": "albums/clout/ОКО/audio/clout - Миром правит.m4a"
+    },
+    {
+        "cover": "albums/clout/ОКО/ОКО.webp",
+        "title": "Ad4m",
+        "artist_1": "clout",
+        "audio": "albums/clout/ОКО/audio/clout - Ad4m.m4a"
+    },
+    {
+        "cover": "albums/clout/ОКО/ОКО.webp",
+        "title": "BoneSSS",
+        "artist_1": "clout",
+        "audio": "albums/clout/ОКО/audio/clout - BoneSSS.m4a"
+    },
+    {
+        "cover": "albums/clout/ОКО/ОКО.webp",
+        "title": "Чудо Света",
+        "artist_1": "clout",
+        "audio": "albums/clout/ОКО/audio/clout - Чудо Света.m4a"
+    },
+    {
+        "cover": "images/sykcore, EPITXME - AINT SLOWING DOWN!.webp",
+        "title": "AINT SLOWING DOWN!",
+        "artist_1": "sykcore",
+        "artist_2": "EPITXME",
+        "audio": "audio/sykcore, EPITXME - AINT SLOWING DOWN!"
+    },
+    {
+        "cover": "images/asteria, an4rch - why can’t i be happy.webp",
+        "title": "why can’t i be happy",
+        "artist_1": "asteria",
+        "artist_2": "an4rch",
+        "audio": "audio/asteria x an4rch - why can’t i be happy.m4a"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "ГИГАБАЙТЫ",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ГИГАБАЙТЫ.m4a"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "СЛОВИЛ ЗВЕЗДУ",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - СЛОВИЛ ЗВЕЗДУ.m4a"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "ANFISA",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ANFISA.mp3"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "ЭТУ И ТУ",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ЭТУ И ТУ.m4a"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "ПЕРЕЗАРЯДКА 3",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - ПЕРЕЗАРЯДКА 3.m4a"
+    },
+    {
+        "cover": "albums/dmtboy/DMTCORE/DMTCORE.webp",
+        "title": "FAKWRK",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - FAKWRK.m4a"
+    },
+    {
+        "cover": "images/Clover!, Vyzer - BAD HABIT!.webp",
+        "title": "BAD HABIT!",
+        "artist_1": "Vyzer",
+        "artist_2": "Clover!",
+        "audio": "audio/Clover!, Vyzer - BAD HABIT!.m4a"
+    },
+    {
+        "cover": "images/Vyzer - I GOT AN EMO CHICK WITH BALLS XD.webp",
+        "title": "I GOT AN EMO CHICK WITH BALLS XD",
+        "artist_1": "Vyzer",
+        "audio": "audio/Vyzer - I GOT AN EMO CHICK WITH BALLS XD.m4a"
+    },
+    {
+        "cover": "images/xaduma - GAH DAMN.webp",
+        "title": "GAH DAMN",
+        "artist_1": "xaduma",
+        "audio": "audio/xaduma - GAH DAMN.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - way it goes.webp",
+        "title": "way it goes",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - way it goes.m4a"
+    },
+    {
+        "cover": "images/GASPXR - JULIE POWERS!.webp",
+        "title": "JULIE POWERS!",
+        "artist_1": "GASPXR",
+        "audio": "audio/GASPXR - JULIE POWERS!.m4a"
+    },
+    {
+        "cover": "images/GASPXR - KIM PINE.webp",
+        "title": "KIM PINE",
+        "artist_1": "GASPXR",
+        "audio": "audio/GASPXR - KIM PINE.m4a"
+    },
+    {
+        "cover": "images/kets4eki, asteria - adding it up.webp",
+        "title": "adding it up",
+        "artist_1": "kets4eki",
+        "artist_2": "asteria",
+        "audio": "audio/kets4eki, asteria - adding it up.mp3"
+    },
+    {
+        "cover": "images/GASPXR - SUMMER 2004.webp",
+        "title": "SUMMER 2004",
+        "artist_1": "GASPXR",
+        "audio": "albums/GASPXR/AUTISM_SPECTRUM_DISORDER_(ASDELUXE)/audio/GASPXR - SUMMER2004.m4a"
+    },
+    {
+        "cover": "images/GASPXR - RAMONA FLOWERS!.webp",
+        "title": "RAMONA FLOWERS!",
+        "artist_1": "GASPXR",
+        "audio": "albums/GASPXR/AUTISM_SPECTRUM_DISORDER_(ASDELUXE)/audio/GASPXR - RAMONA FLOWERS!.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - sorry not sorry.webp",
+        "title": "sorry not sorry",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - sorry not sorry.m4a"
+    },
+    {
+        "cover": "images/babydxll, JXNDRO - Mirror On My Mind - Ultra Slowed.webp",
+        "title": "Mirror On My Mind - Ultra Slowed",
+        "artist_1": "babydxll",
+        "artist_2": "JXNDRO",
+        "audio": "audio/babydxll, JXNDRO - Mirror On My Mind - Ultra Slowed.mp3"
+    },
+    {
+        "cover": "images/CR0T0N, 444pluto, Anti-Light - TONIGHT!.webp",
+        "title": "TONIGHT!",
+        "artist_1": "CR0T0N",
+        "artist_2": "444pluto",
+        "artist_3": "Anti-Light",
+        "audio": "audio/CR0T0N, 444pluto, Anti-Light - TONIGHT!.m4a"
+    },
+    {
+        "cover": "images/CR0T0N, 444pluto, prvttyscrzz, 5GSWAG - HAD ENOUGH!.webp",
+        "title": "HAD ENOUGH!",
+        "artist_1": "CR0T0N",
+        "artist_2": "444pluto",
+        "artist_3": "prvttyscrzz",
+        "audio": "audio/CR0T0N, 444pluto, prvttyscrzz, 5GSWAG - HAD ENOUGH!.mp3"
+    },
+    {
+        "cover": "albums/CR0T0N/The_Red_Carpet/The_Red_Carpet.webp",
+        "title": "Spontaneous",
+        "artist_1": "CR0T0N",
+        "artist_2": "Anti-Light",
+        "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-anti-light--spontaneous.m4a"
+    },
+    {
+        "cover": "albums/CR0T0N/The_Red_Carpet/The_Red_Carpet.webp",
+        "title": "NO YOU DONT!",
+        "artist_1": "CR0T0N",
+        "artist_2": "euphoria",
+        "audio": "albums/CR0T0N/The_Red_Carpet/audio/cr0t0n-euphoria--no_you_dont.m4a"
+    },
+    {
+        "cover": "images/CR0T0N - Make Sense.webp",
+        "title": "Make Sense",
+        "artist_1": "CR0T0N",
+        "audio": "audio/CR0T0N - Make Sense.m4a"
+    },
+    {
+        "cover": "images/CR0T0N, GASPXR, Kana Paint - WE OWN THIS PLACE.webp",
+        "title": "WE OWN THIS PLACE",
+        "artist_1": "CR0T0N",
+        "artist_2": "GASPXR",
+        "artist_3": "Kana Paint",
+        "audio": "audio/CR0T0N, GASPXR, Kana Paint - WE OWN THIS PLACE.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki, 6arelyhuman - BE LIKE ME.webp",
+        "title": "BE LIKE ME",
+        "artist_1": "asteria",
+        "artist_2": "kets4eki",
+        "artist_3": "6arelyhuman",
+        "audio": "audio/asteria, kets4eki, 6arelyhuman - BE LIKE ME.m4a"
+    },
+    {
+        "cover": "images/hubithekid - turn the lightz off.webp",
+        "title": "turn the lightz off",
+        "artist_1": "hubithekid",
+        "audio": "albums/hubithekid/audio/hubithekid - turn the lightz off.mp3"
+    },
+    {
+        "cover": "images/hubithekid, BAEBY ALEX - b.r.a.t..webp",
+        "title": "b.r.a.t.",
+        "artist_1": "hubithekid",
+        "artist_2": "BAEBY ALEX",
+        "audio": "albums/hubithekid/audio/hubithekid, BAEBY ALEX - b.r.a.t..m4a"
+    },
+    {
+        "cover": "images/dmtboy - Ничтожен.webp",
+        "title": "Ничтожен",
+        "artist_1": "dmtboy",
+        "audio": "audio/dmtboy - Ничтожен.m4a"
+    },
+    {
+        "cover": "images/asteria - make you sweat.webp",
+        "title": "make you sweat",
+        "artist_1": "asteria",
+        "audio": "albums/asteria/niche_princess/audio/asteria-make_you_sweat.m4a"
+    },
+    {
+        "cover": "albums/asteria/SCARLET_ASHES/SCARLET_ASHES.webp",
+        "title": "that’s okay...",
+        "artist_1": "asteria",
+        "audio": "albums/asteria/SCARLET_ASHES/audio/asteria - that`s okay....m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki  - RIGHT NOW.webp",
+        "title": "RIGHT NOW",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki  - RIGHT NOW.m4a"
+    },
+    {
+        "cover": "images/Clover! - do it better.webp",
+        "title": "do it better",
+        "artist_1": "Clover!",
+        "audio": "audio/Clover! - do it better.m4a"
+    },
+    {
+        "cover": "images/Anti-Light, zhunii, EPITXME, Proz - ON SIGHT.webp",
+        "title": "ON SIGHT",
+        "artist_1": "Anti-Light",
+        "artist_2": "zhunii",
+        "artist_3": "EPITXME",
+        "artist_4": "Pröz",
+        "audio": "audio/Anti-Light, zhunii, EPITXME, Proz - ON SIGHT.m4a"
+    },
+    {
+        "cover": "images/Anti-Light - MAKE YOU JEALOUS.webp",
+        "title": "MAKE YOU JEALOUS",
+        "artist_1": "Anti-Light",
+        "audio": "audio/Anti-Light - MAKE YOU JEALOUS.m4a"
+    },
+    {
+        "cover": "images/Anti-Light - KISS AND TELL.webp",
+        "title": "KISS AND TELL",
+        "artist_1": "Anti-Light",
+        "audio": "audio/Anti-Light - KISS AND TELL.m4a"
+    },
+    {
+        "cover": "images/Anti-Light - HOT TOPIC.webp",
+        "title": "HOT TOPIC",
+        "artist_1": "Anti-Light",
+        "audio": "audio/Anti-Light - HOT TOPIC.m4a"
+    },
+    {
+        "cover": "images/UpVampin, d3r, Clover! - PARTY WONT STOP!.webp",
+        "title": "PARTY WONT STOP!",
+        "artist_1": "UpVampin",
+        "artist_2": "d3r",
+        "artist_3": "Clover!",
+        "audio": "audio/UpVampin, d3r, Clover! - PARTY WONT STOP!.mp3"
+    },
+    {
+        "cover": "images/kets4eki, m1v, d3r - posted up.webp",
+        "title": "posted up",
+        "artist_1": "kets4eki",
+        "artist_2": "m1v",
+        "artist_3": "d3r",
+        "audio": "audio/kets4eki, m1v, d3r - posted up.m4a"
+    },
+    {
+        "cover": "images/d3r - love bomb.webp",
+        "title": "love bomb",
+        "artist_1": "d3r",
+        "audio": "audio/d3r - love bomb.m4a"
+    },
+    {
+        "cover": "images/d3r - reality.webp",
+        "title": "reality",
+        "artist_1": "d3r",
+        "audio": "audio/d3r - reality.m4a"
+    },
+    {
+        "cover": "images/lunagrace, xaduma - RUTHLESS.webp",
+        "title": "RUTHLESS",
+        "artist_1": "lunagrace",
+        "artist_2": "xaduma",
+        "audio": "audio/lunagrace, xaduma - RUTHLESS.m4a"
+    },
+    {
+        "cover": "images/EPITXME - TOLD HER NAH!.webp",
+        "title": "TOLD HER NAH!",
+        "artist_1": "EPITXME",
+        "audio": "albums/EPITXME/SELFISH/audio/EPITXME - TOLD HER NAH!.m4a"
+    },
+    {
+        "cover": "images/EPITXME - TOLD HER NAH!.webp",
+        "title": "CHANCE!",
+        "artist_1": "EPITXME",
+        "audio": "albums/EPITXME/SELFISH/audio/EPITXME - CHANCE!.m4a"
+    },
+    {
+        "cover": "images/EPITXME - TOLD HER NAH!.webp",
+        "title": "CAN’T GET ENOUGH!",
+        "artist_1": "EPITXME",
+        "audio": "albums/EPITXME/SELFISH/audio/EPITXME - CAN’T GET ENOUGH!.m4a"
+    },
+    {
+        "cover": "images/EPITXME - TOLD HER NAH!.webp",
+        "title": "NAH!",
+        "artist_1": "EPITXME",
+        "audio": "albums/EPITXME/SELFISH/audio/EPITXME - NAH!.m4a"
+    },
+    {
+        "cover": "images/EPITXME - TOLD HER NAH!.webp",
+        "title": "ON MY OWN!",
+        "artist_1": "EPITXME",
+        "artist_2": "4ortake",
+        "audio": "albums/EPITXME/SELFISH/audio/EPITXME, 4ortake - ON MY OWN!.m4a"
+    },
+    {
+        "cover": "images/Vee4r, EPITXME - NO CHANCE!.webp",
+        "title": "NO CHANCE!",
+        "artist_1": "Vee4r",
+        "artist_2": "EPITXME",
+        "audio": "audio/Vee4r, EPITXME - NO CHANCE!.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, kets4eki, asteria - moving like a zombie.webp",
+        "title": "moving like a zombie",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "kets4eki",
+        "artist_3": "asteria",
+        "audio": "audio/Anarchist Sanctuary, kets4eki, asteria - moving like a zombie.m4a"
+    },
+    {
+        "cover": "images/4ortake - world star.webp",
+        "title": "world star",
+        "artist_1": "4ortake",
+        "audio": "albums/4ortake/audio/4ortake - world star.m4a"
+    },
+    {
+        "cover": "images/asteria - THAT’S THE WAY I LIKE IT.webp",
+        "title": "THAT’S THE WAY I LIKE IT",
+        "artist_1": "asteria",
+        "audio": "audio/asteria - THAT’S THE WAY I LIKE IT.m4a"
+    },
+    {
+        "cover": "images/Vyzer - I KNOW IT.webp",
+        "title": "I KNOW IT",
+        "artist_1": "Vyzer",
+        "audio": "audio/Vyzer - I KNOW IT.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - WATCH ME BALL OUT.webp",
+        "title": "WATCH ME BALL OUT",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - WATCH ME BALL OUT.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - moneyright.webp",
+        "title": "moneyright",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - moneyright.m4a"
+    },
+    {
+        "cover": "images/xaduma - party!.webp",
+        "title": "party!",
+        "artist_1": "xaduma",
+        "audio": "audio/xaduma - party!.m4a"
+    },
+    {
+        "cover": "images/kets4eki, asteria - DANCE FOR ME.webp",
+        "title": "DANCE FOR ME #AN4CHKORE",
+        "artist_1": "kets4eki",
+        "artist_2": "asteria",
+        "audio": "audio/kets4eki, asteria - DANCE FOR ME.mp3"
+    },
+    {
+        "cover": "images/блэйзи - лень.webp",
+        "title": "лень :/",
+        "artist_1": "блэйзи?",
+        "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи--лень.mp3"
+    },
+    {
+        "cover": "images/блэйзи - морально и физически.webp",
+        "title": "морально и физически",
+        "artist_1": "блэйзи?",
+        "audio": "audio/блэйзи - морально и физически.m4a"
+    },
+    {
+        "cover": "images/Shluzov - её руки.webp",
+        "title": "Её руки",
+        "artist_1": "Shluzov",
+        "audio": "audio/Shluzov - её руки.m4a"
+    },
+    {
+        "cover": "images/блэйзи - z43balo.webp",
+        "title": "z4#balo ///",
+        "artist_1": "блэйзи?",
+        "audio": "albums/блэйзи/h0rny_p4wz.blz/audio/блэйзи--z43balo.mp3"
+    },
+    {
+        "cover": "images/Evilfan, блэйзи - по бартеру.webp",
+        "title": "по бартеру",
+        "artist_1": "Evilfan",
+        "artist_2": "блэйзи?",
+        "audio": "audio/Evilfan, блэйзи - по бартеру.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - ON THE DAILY.webp",
+        "title": "ON THE DAILY",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - ON THE DAILY.m4a"
+    },
+    {
+        "cover": "images/5GSWAG, ket4eki, asteria - stres stres stres.webp",
+        "title": "stres stres stres",
+        "artist_1": "5GSWAG",
+        "artist_2": "kets4eki",
+        "artist_3": "asteria",
+        "audio": "audio/5GSWAG, ket4eki, asteria - stres stres stres.mp3"
+    },
+    {
+        "cover": "images/wikuro, Vee4r - KNIVES.webp",
+        "title": "KNIVES",
+        "artist_1": "wikuro",
+        "artist_2": "Vee4r",
+        "audio": "albums/wikuro/KNIVES_EP/audio/wikuro, Vee4r - KNIVES.mp3"
+    },
+    {
+        "cover": "images/wikuro, Vee4r - I WANT IT!.webp",
+        "title": "I WANT IT!",
+        "artist_1": "wikuro",
+        "artist_2": "Vee4r",
+        "audio": "albums/wikuro/KNIVES_EP/audio/wikuro, Vee4r - I WANT IT!.mp3"
+    },
+    {
+        "cover": "images/wikuro, Vee4r - BETTER!.webp",
+        "title": "BETTER!",
+        "artist_1": "wikuro",
+        "artist_2": "Vee4r",
+        "audio": "albums/wikuro/KNIVES_EP/audio/wikuro, Vee4r - BETTER!.mp3"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - TO THE FLOOR.webp",
+        "title": "TO THE FLOOR",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - TO THE FLOOR.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - BLOODSTAIN BANDS.webp",
+        "title": "BLOODSTAIN BANDS",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - BLOODSTAIN BANDS.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - quiet overdose.webp",
+        "title": "quiet overdose",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - quiet overdose.mp3"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - without me.webp",
+        "title": "without me",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - without me.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - drugs callin.webp",
+        "title": "drugs callin’",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - drugs callin.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - cuz i wanna.webp",
+        "title": "cuz i wanna",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - cuz i wanna.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - if you bleed.webp",
+        "title": "if you bleed",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - if you bleed.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - my friends r dead.webp",
+        "title": "my friends r dead",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - my friends r dead.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - iwokeuplike.webp",
+        "title": "iwokeuplike",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - iwokeuplike.m4a"
+    },
+    {
+        "cover": "images/Anarchist Sanctuary, asteria, kets4eki - fresh asf.webp",
+        "title": "fresh asf",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - fresh asf.m4a"
+    },
+    {
+        "cover": "images/xxxmanera - usb.webp",
+        "title": "usb",
+        "artist_1": "xxxmanera",
+        "audio": "albums/xxxmanera/HUNNID_GATEKEEPING/audio/xxxmanera--usb.mp3"
+    },
+    {
+        "cover": "images/d3r - jealous.webp",
+        "title": "jealous",
+        "artist_1": "d3r",
+        "audio": "audio/d3r - jealous.mp3"
+    },
+    {
+        "cover": "images/dollreal, d3r - RED.webp",
+        "title": "RED",
+        "artist_1": "dollreal",
+        "artist_2": "d3r",
+        "audio": "audio/dollreal, d3r - RED.m4a"
+    },
+    {
+        "cover": "images/d3r, kets4eki, asteria - DROP IT!.webp",
+        "title": "DROP IT!",
+        "artist_1": "d3r",
+        "artist_2": "kets4eki",
+        "artist_3": "asteria",
+        "audio": "audio/d3r, kets4eki, asteria - DROP IT!.m4a"
+    },
+    {
+        "cover": "images/Upvampin, kets4eki, 5GSWAG - PASS THAT HOE AROUND!.webp",
+        "title": "PASS THAT HOE AROUND!",
+        "artist_1": "UpVampin",
+        "artist_2": "kets4eki",
+        "artist_3": "5GSWAG",
+        "audio": "audio/Upvampin, kets4eki, 5GSWAG - PASS THAT HOE AROUND!.m4a"
+    },
+    {
+        "cover": "images/clout - sEx dOLL.webp",
+        "title": "sEx dOLL%)",
+        "artist_1": "clout",
+        "audio": "albums/clout/КАТАРСИС/audio/clout--sex_doll.m4a"
+    },
+    {
+        "cover": "images/skypebf, kets4eki, Syris - talk shit.webp",
+        "title": "talk shit",
+        "artist_1": "skypebf",
+        "artist_2": "kets4eki",
+        "artist_3": "Syris",
+        "audio": "audio/skypebf, kets4eki, Syris - talk shit.m4a"
+    },
+    {
+        "cover": "images/dmtboy - GET KRANK.webp",
+        "title": "GET KRANK",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/DMTCORE/audio/dmtboy - GET KRANK.m4a"
+    },
+    {
+        "cover": "images/dmtboy - OMGDBL.webp",
+        "title": "OMGDBL",
+        "artist_1": "dmtboy",
+        "audio": "albums/dmtboy/SUCK-IT/audio/dmtboy--omgdbl.m4a"
+    },
+    {
+        "cover": "images/Kai Angel - im all blessed the fuck up.webp",
+        "title": "im all blessed the fuck up",
+        "artist_1": "Kai Angel",
+        "audio": "albums/Kai_Angel/damage/audio/Kai Angel - im all blessed the fuck up.m4a"
+    },
+    {
+        "cover": "images/Kai Angel - Pretty Girls.webp",
+        "title": "Pretty Girls",
+        "artist_1": "Kai Angel",
+        "audio": "audio/Kai Angel - Pretty Girls.m4a"
+    },
+    {
+        "cover": "images/Vizzyx - BUSINESS CLASS.webp",
+        "title": "BUSINESS CLASS",
+        "artist_1": "Vizzyx",
+        "audio": "audio/Vizzyx - BUSINESS CLASS.m4a"
+    },
+    {
+        "cover": "images/Vizzyx, `ёarly - INFLUENTIAL.webp",
+        "title": "INFLUENTIAL",
+        "artist_1": "Vizzyx",
+        "artist_2": "`ёarly",
+        "audio": "audio/Vizzyx, `ёarly - INFLUENTIAL.mp3"
+    },
+    {
+        "cover": "images/asteria, Lytra - bad bad bad.webp",
+        "title": "bad bad bad",
+        "artist_1": "asteria",
+        "artist_2": "Lytra",
+        "audio": "albums/asteria/niche_princess/audio/asteria-lytra--bad_bad_bad.m4a"
+    },
+    {
+        "cover": "images/Lytra, Vyzer - FAKE LOVE.webp",
+        "title": "FAKE LOVE",
+        "artist_1": "Lytra",
+        "artist_2": "Vyzer",
+        "audio": "audio/Lytra, Vyzer - FAKE LOVE.mp3"
+    },
+    {
+        "cover": "images/Vyzer, 6arleyhuman - LUV ME.webp",
+        "title": "LUV ME",
+        "artist_1": "Vyzer",
+        "artist_2": "6arelyhuman",
+        "audio": "audio/Vyzer, 6arleyhuman - LUV ME.m4a"
+    },
+    {
+        "cover": "images/asteria, 6arleyhuman - Take A Pic.webp",
+        "title": "Take A Pic",
+        "artist_1": "asteria",
+        "artist_2": "6arelyhuman",
+        "audio": "audio/asteria, 6arleyhuman - Take A Pic.mp3"
+    },
+    {
+        "cover": "images/m0v, m1v - addicts.webp",
+        "title": "run",
+        "artist_1": "m0v",
+        "artist_2": "m1v",
+        "audio": "audio/m0v, m1v - addicts.m4a"
+    },
+    {
+        "cover": "images/m0v, m1v - run.webp",
+        "title": "addicts",
+        "artist_1": "m0v",
+        "artist_2": "luvwillow",
+        "artist_3": "m1v",
+        "audio": "audio/m0v, m1v - run.m4a"
+    },
+    {
+        "cover": "images/rompy - M1NVT3.webp",
+        "title": "//M1NVT3",
+        "artist_1": "rompy",
+        "audio": "audio/rompy - M1NVT3.m4a"
+    },
+    {
+        "cover": "images/vinetta - ПУЛЬС.webp",
+        "title": "ПУЛЬС",
+        "artist_1": "vinetta",
+        "audio": "albums/vinetta/CULT/audio/vinetta - ПУЛЬС.m4a"
+    },
+    {
+        "cover": "images/vinetta - СЕТИ.webp",
+        "title": "СЕТИ",
+        "artist_1": "vinetta",
+        "audio": "albums/vinetta/CULT/audio/vinetta - СЕТИ.m4a"
+    },
+    {
+        "cover": "images/vinetta - D4BST3P.webp",
+        "title": "D4BST3P",
+        "artist_1": "vinetta",
+        "audio": "albums/vinetta/CULT/audio/vinetta - D4BST3P.m4a"
+    },
+    {
+        "cover": "images/wikuro - I REMEMBER.webp",
+        "title": "I REMEMBER",
+        "artist_1": "wikuro",
+        "audio": "audio/wikuro - I REMEMBER.mp3"
+    },
+    {
+        "cover": "images/Vizzyx, stravvbery - Соседи.webp",
+        "title": "Соседи",
+        "artist_1": "Vizzyx",
+        "artist_2": "stravvbery",
+        "audio": "audio/Vizzyx, stravvbery - Соседи.m4a"
+    },
+    {
+        "cover": "images/Vizzyx - LIFESTYLE.webp",
+        "title": "LIFESTYLE",
+        "artist_1": "Vizzyx",
+        "audio": "audio/Vizzyx - LIFESTYLE.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki - pick & choose.webp",
+        "title": "pick & choose",
+        "artist_1": "asteria",
+        "artist_2": "kets4eki",
+        "audio": "audio/asteria, kets4eki - pick & choose.mp3"
+    },
+    {
+        "cover": "images/JDFLAG - LЮБИТЬ.webp",
+        "title": "LЮБИТЬ",
+        "artist_1": "JDFLAG",
+        "audio": "albums/JDFLAG/FLAГSTRИK/audio/JDFLAG - LЮБИТЬ.m4a"
+    },
+    {
+        "cover": "images/yungalligator, athysue - angelo4ek.webp",
+        "title": "angelo4ek",
+        "artist_1": "yungalligator",
+        "artist_2": "athysue",
+        "audio": "audio/yungalligator, athysue - angelo4ek.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki - TOO MANY LINES!.webp",
+        "title": "TOO MANY LINES!",
+        "artist_1": "asteria",
+        "artist_2": "kets4eki",
+        "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria-kets4eki--too_many_lines.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki - DON`T UNDERSTAND IT.webp",
+        "title": "DON’T UNDERSTAND IT",
+        "artist_1": "asteria",
+        "artist_2": "kets4eki",
+        "audio": "albums/asteria/ASTERIA_VOL._1/audio/asteria-kets4eki--dont_understand_it.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki - ULTRA INSTINCT.webp",
+        "title": "ULTRA INSTINCT",
+        "artist_1": "asteria",
+        "artist_2": "kets4eki",
+        "audio": "audio/asteria, kets4eki - ULTRA INSTINCT.m4a"
+    },
+    {
+        "cover": "images/Lytra, asteria, kets4eki - HOLD UP!.webp",
+        "title": "HOLD UP!",
+        "artist_1": "Lytra",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "audio/Lytra, asteria, kets4eki - HOLD UP!.m4a"
+    },
+    {
+        "cover": "images/Lytra, kets4eki, Sillage - ENOUGH.webp",
+        "title": "ENOUGH",
+        "artist_1": "Lytra",
+        "artist_2": "kets4eki",
+        "artist_3": "Sillage",
+        "audio": "audio/Lytra, kets4eki, Sillage - ENOUGH.m4a"
+    },
+    {
+        "cover": "images/kets4eki, asteria - 40 bands in this bitch.webp",
+        "title": "40 bands in this bitch",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - 40 bands in this bitch.m4a"
+    },
+    {
+        "cover": "images/Clover!, Proz - BODYBAGS!.webp",
+        "title": "BODYBAGS!",
+        "artist_1": "Clover!",
+        "artist_2": "Pröz",
+        "audio": "audio/Clover!, Proz - BODYBAGS!.m4a"
+    },
+    {
+        "cover": "images/asteria, kets4eki - hell yeah!.webp",
+        "title": "hell yeah!",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - hell yeah!.m4a"
+    },
+    {
+        "cover": "images/шейди, akiko! - intheclub.webp",
+        "title": "#intheclub ",
+        "artist_1": "шейди",
+        "artist_2": "akiko!",
+        "audio": "audio/шейди, akiko! - intheclub.mp3"
+    },
+    {
+        "cover": "images/asteria, kets4eki - all u can eat.webp",
+        "title": "all u can eat",
+        "artist_1": "Anarchist Sanctuary",
+        "artist_2": "asteria",
+        "artist_3": "kets4eki",
+        "audio": "albums/asteria/ASFRIDAYS/audio/Anarchist Sanctuary, asteria, kets4eki - all u can eat.m4a"
+    },
+    {
+        "cover": "images/Vyzer - STAR!.webp",
+        "title": "STAR!",
+        "artist_1": "Vyzer",
+        "audio": "audio/Vyzer - STAR!.m4a"
+    },
+    {
+        "cover": "images/Vyzer - NO TIME.webp",
+        "title": "NO TIME",
+        "artist_1": "Vyzer",
+        "audio": "audio/Vyzer - NO TIME.m4a"
+    },
+    {
+        "cover": "albums/clout/КИБЕРПСИХОЗ.ERROR/КИБЕРПСИХОЗ.ERROR.webp",
+        "title": "МРТ",
+        "artist_1": "clout",
+        "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - МРТ.m4a"
+    },
+    {
+        "cover": "albums/clout/КИБЕРПСИХОЗ.ERROR/КИБЕРПСИХОЗ.ERROR.webp",
+        "title": "ХтП",
+        "artist_1": "clout",
+        "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - ХтП.m4a"
+    },
+    {
+        "cover": "albums/clout/КИБЕРПСИХОЗ.ERROR/КИБЕРПСИХОЗ.ERROR.webp",
+        "title": "КоД ХаОса*404#",
+        "artist_1": "clout",
+        "audio": "albums/clout/КИБЕРПСИХОЗ.ERROR/audio/clout - КоД ХаОса.m4a"
+    },
+    {
+        "cover": "images/Clover! - YOU AND I.webp",
+        "title": "YOU AND I",
+        "artist_1": "Clover!",
+        "audio": "audio/Clover! - YOU AND I.mp3"
+    },
+    {
+        "cover": "images/d3r - im so delusional.webp",
+        "title": "im so delusional",
+        "artist_1": "d3r",
+        "audio": "audio/d3r - im so delusional.m4a"
+    },
+    {
+        "cover": "images/Clover! - bacardi!.webp",
+        "title": "bacardi!",
+        "artist_1": "Clover!",
+        "audio": "audio/Clover! - bacardi!.m4a"
+    },
+    {
+        "cover": "images/Anti-Light, Clover!, Proz - DYNAMITE!.webp",
+        "title": "DYNAMITE",
+        "artist_1": "Anti-Light",
+        "artist_2": "Clover!",
+        "artist_3": "Pröz",
+        "audio": "audio/AntiLight-Clover-Proz--DYNAMITE.ogg"
+    },
+    {
+        "cover": "images/d3r, kets4eki, Proz - life force.webp",
+        "title": "life force",
+        "artist_1": "d3r",
+        "artist_2": "kets4eki",
+        "artist_3": "Pröz",
+        "audio": "audio/d3r, kets4eki, Proz - life force.m4a"
+    },
+    {
+        "cover": "images/Clover! - CROWD PLEASER!.webp",
+        "title": "CROWD PLEASER!",
+        "artist_1": "Clover!",
+        "audio": "audio/Clover! - CROWD PLEASER!.m4a"
+    },
+    {
+        "cover": "images/GASPXR, CR0T0N, BroA$tar - ADHD 3!.webp",
+        "title": "ADHD 3!",
+        "artist_1": "GASPXR",
+        "artist_2": "CR0T0N",
+        "artist_3": "BroA$tar",
+        "audio": "audio/GASPXR - ADHD3.mp3"
+    },
+    {
+        "cover": "images/p6inkillr, Anti-Light - DANCING IN THE DARK.webp",
+        "title": "DANCING IN THE DARK",
+        "artist_1": "p6inkillr",
+        "artist_2": "Anti-Light",
+        "audio": "audio/p6inkillr, Anti-Light - DANCING IN THE DARK.mp3"
+    },
+    {
+        "cover": "images/p6inkillr, zhunii - SILHOUETTE.webp",
+        "title": "SILHOUETTE",
+        "artist_1": "p6inkillr",
+        "artist_2": "zhunii",
+        "audio": "audio/p6inkillr, zhunii - SILHOUETTE.mp3"
+    },
+    {
+        "cover": "images/p6inkillr - sweet temptation.webp",
+        "title": "sweet temptation",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr - sweet temptation.mp3"
+    },
+    {
+        "cover": "images/p6inkillr - ETERNAL.webp",
+        "title": "ETERNAL",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr - ETERNAL.mp3"
+    },
+    {
+        "cover": "images/p6inkillr - kill me.webp",
+        "title": "kill me",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr - kill me.mp3"
+    },
+    {
+        "cover": "images/p6inkillr - SWEET LIKE SIN.webp",
+        "title": "SWEET LIKE SIN",
+        "artist_1": "p6inkillr",
+        "audio": "audio/p6inkillr - SWEET LIKE SIN.mp3"
+    },
+    {
+        "cover": "images/p6inkillr, dollreal, Proz - TAKE A BITE.webp",
+        "title": "TAKE A BITE",
+        "artist_1": "p6inkillr",
+        "artist_2": "dollreal",
+        "artist_3": "Pröz",
+        "audio": "audio/p6inkillr, dollreal, Proz - TAKE A BITE.mp3"
+    },
+    {
+        "cover": "images/enveel - cutie girl (Speed Up).webp",
+        "title": "cutie girl (Speed Up)",
+        "artist_1": "enveel",
+        "audio": "audio/enveel - cutie girl (Speed Up).m4a"
+    },
+    {
+        "cover": "images/xaduma, UpVampin - BLOODSUCKER.webp",
+        "title": "BLOODSUCKER",
+        "artist_1": "xaduma",
+        "artist_2": "UpVampin",
+        "audio": "audio/xaduma, UpVampin - BLOODSUCKER.mp3"
+    },
+    {
+        "cover": "images/xaduma - DANCE.webp",
+        "title": "DANCE",
+        "artist_1": "xaduma",
+        "audio": "audio/xaduma - DANCE.m4a"
+    },
+    {
+        "cover": "images/EPITXME, xaduma - UH HUH!.webp",
+        "title": "UH HUH!",
+        "artist_1": "EPITXME",
+        "artist_2": "xaduma",
+        "audio": "audio/EPITXME, xaduma - UH HUH!.m4a"
+    },
+    {
+        "cover": "images/EPITXME, xaduma - SUM MORE!.webp",
+        "title": "SUM MORE!",
+        "artist_1": "EPITXME",
+        "artist_2": "xaduma",
+        "audio": "audio/EPITXME, xaduma - SUM MORE!.m4a"
+    },
+    {
+        "cover": "images/EPITXME, sxcredmane - ANYTHING YOU WANT!.webp",
+        "title": "ANYTHING YOU WANT!",
+        "artist_1": "EPITXME",
+        "artist_2": "sxcredmane",
+        "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, sxcredmane - ANYTHING YOU WANT!.m4a"
+    },
+    {
+        "cover": "images/EPITXME, xaduma - LA LA LA.webp",
+        "title": "LA LA LA",
+        "artist_1": "EPITXME",
+        "artist_2": "xaduma",
+        "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, xaduma - LA LA LA.m4a"
+    },
+    {
+        "cover": "images/EPITXME, xaduma - LA LA LA.webp",
+        "title": "TO THA BEAT! (Remix)",
+        "artist_1": "EPITXME",
+        "artist_2": "xaduma",
+        "audio": "albums/EPITXME/UNAVOIDABLE/audio/EPITXME, xaduma - TO THA BEAT! (Remix).m4a"
+    }
+]

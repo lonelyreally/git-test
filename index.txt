@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/new_style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="icon" href="icons/logo.svg" type="image/x-icon">
+    <title>new_audioplayer</title>
+</head>
+    
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <aside>
+                <!-- ЛОГО -->
+                <div class="logo"><img src="icons/logo.svg" alt="">
+                    <p>lonely</p>
+                </div>
+                <!-- ПАНЕЛЬ -->
+                <nav class="panel">
+                    <ol>
+                        <li class="but panel_btn active" data-tab="playlist">
+                            <img src="icons/playlist-logo.svg" alt="">
+                            <p>Мои треки</p>
+                        </li>
+                        <li class="but panel_btn" data-tab="artists">
+                            <img src="icons/artists-icon.svg" alt="">
+                            <p>Артисты</p>
+                        </li>
+                    </ol>
+                </nav>
+            </aside>
+            <main>
+                <div class="screen">
+                    <!-- ПЛЕЙЛИСТ -->
+                    <div class="playlist pane active" id="playlist">
+                        <div class="zag">Мои треки</div>
+                        <div class="tracklist"></div>
+                    </div>
+                    <!-- СПИСОК ИСПОЛНИТЕЛЕЙ -->
+                    <div class="artists_list pane" id="artists">
+                        <div class="zag">Исполнители</div>
+                        <div class="artists"></div>
+                    </div>
+                    <!-- ИСПОЛНИТЕЛИ В ОТКРЫВАЮЩЕМСЯ ОКНЕ -->
+                    <div class="artist-click">
+                        <div class="artist-click-hat">
+                            <img class="but close-artist" src="icons/artists-info-close.svg" alt="">
+                            <div class="zag">Исполнители</div>
+                        </div>
+                        <div class="test-grid"></div>
+                    </div>
+                    <!-- ПРОФИЛЬ ИСПОЛНИТЕЛЯ -->
+                    <div class="artist-profile pane" id="artist-profile">
+                        <img class="but close-artist-profile pane_btn" data-tab="artists" src="icons/close-artist-profile.svg" alt="">
+                        <div class="artist-profile-content">
+                            <div class="artist-profile-hat">
+                                <img class="artist-profile-img" src="" alt="">
+                                <div class="artist-profile-name"></div>
+                            </div>
+                            <div class="singlesANDfav">
+                                <div class="category-name">
+                                    <div class="artist-profile-category-name checkSingles but pane_btn" data-tab="artists-singles">
+                                        <p>Синглы</p>
+                                        <img src="icons/see all.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="singles-grid"></div>
+                            </div>
+                            <div class="category-name">
+                                <div class="artist-profile-category-name checkAlbums but pane_btn" data-tab="artists-albums">
+                                    <p>Альбомы</p>
+                                    <img src="icons/see all.svg" alt="">
+                                </div>
+                            </div>
+                            <div class="albums-grid"></div>
+                        </div>
+                    </div>
+                    <!-- ОТКРЫТЫЙ АЛЬБОМ -->
+                    <div class="alb pane" id="open-album"> dsfdsfdsffdsап45543
+                        <img class="but album-tracklist-close" src="icons/album-tracklist-close.svg" alt="">
+                            <div class="album-tracklist">
+                                <div class="album-tracklist-header">
+                                    <img class="album-cover" src="" alt="">
+                                    <div class="about-album">
+                                        <div class="album-tracklist-title"></div>
+                                        <div class="album-tracklist-artist"></div>
+                                    </div>
+                                </div>
+                                <div class="album-tracklist-grid">
+                                </div>
+                            </div>
+                    </div>
+                    <!-- МЕНЮ ВСЕ СИНГЛЫ -->
+                    <div class="all-single pane" id="artists-singles">
+                        <div class="head">
+                            <img class="close-all-single but pane_btn" data-tab="artist-profile" src="icons/close-artist-profile.svg" alt="">
+                            <div class="all-single-artist-name zag"></div>
+                        </div>
+                        <div class="all-singles-grid-set"></div>
+                    </div>
+                    <!-- МЕНЮ ВСЕ АЛЬБОМЫ -->
+                    <div class="all-album pane" id="artists-albums">
+                            <div class="head">
+                                <img class="close-all-album but pane_btn" data-tab="artist-profile" src="icons/close-artist-profile.svg" alt="">
+                                <div class="all-album-artist-name zag"></div>
+                            </div>
+                            <div class="all-albums-grid-set">
+                                <div class="album">
+                                    <img class="all-album-grid-img" src="" alt="">
+                                    <div class="album-name"></div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+                <!-- ПЛЕЕР -->
+                <div class="player">
+                    <input class="progress" type="range">
+                    <div class="player__track">
+                        <img class="song_img player__track-cover" src="" alt="">
+                        <div class="player__track-info">
+                            <p class="player__track-title song_info__title"></p>
+                            <p class="player__track-artists list_of_artists"></p>
+                        </div>
+                    </div>
+                    <div class="song_group">
+                        <img class="but loop_song_button" src="icons/loop-icon.svg" alt="">
+                        <img class="but prev_song_button" src="icons/prev-icon.svg" alt="">
+                        <img class="but play_song_button" src="icons/main-play-icon.svg" alt="">
+                        <img class="but next_song_button" src="icons/next-icon.svg" alt="">
+                        <img class="but mix_songs_button" src="icons/mix-icon.svg" alt="">
+                    </div>
+                    <div class="volume-control">
+                        <img class="but volume_play_button" src="icons/unmute-icon.svg" alt="">
+                        <div class="change-volume-box"><input class="change-volume" min="0" max="1" step="0.01" value="1" type="range" name="" id=""></div>
+                    </div>
+                    <div class="player__track-time">
+                        <p class="current_time">00:00</p>/<p class="song_duration">00:00</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+        
+        <div class="open-cover-back"></div>
+        <div class="open-cover">
+            <div class="close-open-cover"><img src="icons/maybe-new-close.svg" alt=""></div>
+            <img class="open-cover-img" src="" alt="">
+        </div>
+    <script src="java_script/new_main.js"></script>
+</body>
+</html>
